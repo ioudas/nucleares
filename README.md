@@ -12,7 +12,7 @@ The repo contains [AGENTS.md](AGENTS.md) which teaches your AI agent of choice h
 
 ### Usage
 1. Clone the repo
-2. Open any AI agent in the directory
+2. Open any AI agent in the directory. I use [Antigravity](http://antigravity.google/download) (agentic version of Gemini).
 3. Ask any question about the game. If you ask for help with your current game, the agent will try to connect to the game's integrated HTTP server (if you enable it in the PDA->Status inside the game) to tailor the answer to your situation. 
 
 ### Comparing to real world
