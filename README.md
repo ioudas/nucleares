@@ -1,4 +1,4 @@
-# Nucleares — Manual & Knowledge Base
+# Nucleares — Manual & Agent Skill
 
 An updated and improved operator's manual for the nuclear power plant simulation game ***Nucleares*** (verified through **V 2.2.26.229**), built from community Discord dumps, dev-log patch notes, and real-world PWR engineering principles.
 
@@ -6,6 +6,17 @@ An updated and improved operator's manual for the nuclear power plant simulation
 - **[NUCLEARES_Compact_Manual.md](NUCLEARES_Compact_Manual.md)** — Primary engineering guide & operator's manual (Markdown).
 - **[NUCLEARES_Compact_Manual.pdf](NUCLEARES_Compact_Manual.pdf)** — Printable PDF version (rebuild with `python tools/generate_pdf.py`).
 - **[NUCLEARES_Manual_Errata.md](NUCLEARES_Manual_Errata.md)** — Corrections to the official PDF v1.9, patch deltas, and undocumented panels.
+
+## Agent skill
+The repo contains [AGENTS.md](AGENTS.md) which teaches your AI agent of choice how to search the discord index and optionally access you in-game server.
+
+### Usage
+1. Clone the repo
+2. Open any AI agent in the directory
+3. Ask any question about the game. If you ask for help with your current game, the agent will try to connect to the game's integrated HTTP server (if you enable it in the game options) to tailor the answer to your situation. 
+
+### Comparing to real world
+The agent has instructions to include comparison to real-world nuclear powerplants when it answers. If you don't like it, you can edit the "Answering Style" section in [AGENTS.md](AGENTS.md#5-answering-style)
 
 ## Updating the Discord Index
 The raw Discord dumps (`discord_channels/`) are excluded from git; only the prebuilt search index (`index/`) is tracked.
