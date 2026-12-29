@@ -8,12 +8,12 @@ An updated and improved operator's manual for the nuclear power plant simulation
 - **[NUCLEARES_Manual_Errata.md](NUCLEARES_Manual_Errata.md)** — Corrections to the official PDF v1.9, patch deltas, and undocumented panels.
 
 ## Agent skill
-The repo contains [AGENTS.md](AGENTS.md) which teaches your AI agent of choice how to search the discord index and optionally access you in-game server.
+The repo contains [AGENTS.md](AGENTS.md) which teaches your AI agent of choice how to search the discord index and optionally access your in-game server.
 
 ### Usage
 1. Clone the repo
 2. Open any AI agent in the directory
-3. Ask any question about the game. If you ask for help with your current game, the agent will try to connect to the game's integrated HTTP server (if you enable it in the game options) to tailor the answer to your situation. 
+3. Ask any question about the game. If you ask for help with your current game, the agent will try to connect to the game's integrated HTTP server (if you enable it in the PDA->Status inside the game) to tailor the answer to your situation. 
 
 ### Comparing to real world
 The agent has instructions to include comparison to real-world nuclear powerplants when it answers. If you don't like it, you can edit the "Answering Style" section in [AGENTS.md](AGENTS.md#5-answering-style)
