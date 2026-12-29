@@ -30,7 +30,7 @@ To incorporate newer Discord messages:
    ```
 
 ## Credits
-- **Game Creator:** `nucleares` — for building and actively maintaining this amazing game!. We all understand that nobody likes writing documentation so I, for one, forgive him for not updating the manual for over a year 😅
+- **Game Creator:** `Ivan/Aerilian Games` — for building and actively maintaining this amazing game!. We all understand that nobody likes writing documentation so I, for one, forgive him for not keeping the manual completely up-to-date 😅
 - **Discord Community Helpers:** Thanks to the tireless community contributors whose explanations, testing, and diagrams made this manual possible, including `samthewreck`, `golden_aura`, `finnfurwolf`, `corvuscorax1855`, `dazzed4589`, `kerballone`, `faurana`, and `nightmare.night`.
 - **AI Assistance:**
   - **Gemini Neon Extra High** — manual generation and fact verification against Discord archives.
