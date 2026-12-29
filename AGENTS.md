@@ -1,6 +1,6 @@
 # Nucleares Knowledge Base — AI Assistant Instructions
 
-This repository (`c:\git\nucleares`) is a **local reference and study workspace for the nuclear power plant simulation game *Nucleares*** (currently verified through **V 2.2.26.229**, Dec 2026).
+This repository is a **local reference and study workspace for the nuclear power plant simulation game *Nucleares*** (currently verified through **V 2.2.26.229**, Dec 2026).
 
 Whenever the user asks questions about *Nucleares* mechanics, troubleshooting, control room panels, physics, or how the game compares to real-world Pressurized Water Reactors (PWRs), **always consult the local repository data first** instead of relying on web search or memory (most online search results and older guides are outdated for current versions of *Nucleares*).
 
