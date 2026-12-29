@@ -1,0 +1,526 @@
+=== [11/11/2026 1:52 PM] nucleares (announcements/announcements-page-1.html) [react:325] ===
+@Unknown User Nucleares Is NOT Abandoned
+
+Hey everyone!
+
+I've seen a few comments lately suggesting that Nucleares has been abandoned, especially since I started working on CICLON and NRS. So I figured it's time to clear things up!
+
+No, Nucleares is not abandoned. Not even close. 
+
+First, a little clarification about what's going on.
+
+CICLON is a parallel project I've been working on. It's a new simulation engine that will eventually power a separate game called NRS (Nuclear Reactor Simulator). Yes, another nuclear reactor game. Apparently, one wasn't enough for me. I may have a problem. 
+
+But while both games share the same nuclear theme, they have different goals. NRS will lean much more heavily into the technical simulation side, while Nucleares will continue being what it was always meant to be: a mix of simulation, gameplay, exploration, and the occasional nuclear disaster caused by questionable decisions.
+
+And here's the important part: CICLON and NRS aren't replacing Nucleares. Quite the opposite! A lot of the technology, experience, and improvements coming out of those projects will eventually find their way back into Nucleares.
+
+So, what's happening with Nucleares?
+
+I'm currently working on a major update that will bring several improvements and new features, including:
+
+- A redesigned UI
+- A new inventory system
+- A map
+- General improvements across the game
+- And a few more things I'd rather keep as surprises for now!
+
+There's still plenty of work ahead, and I'm not going to throw out release dates until I'm confident I can meet them. But development is very much alive.
+
+I also know that things have been quieter than they should have been lately, and I completely understand why some of you started wondering what was going on. That's fair. I should have communicated better.
+
+But I want to make one thing absolutely clear: I'm not done with Nucleares.
+
+There's still a lot I want to build, improve, and experiment with. And after everything we've been through together (including all those reactors you somehow managed to destroy), I'm certainly not walking away now.
+
+Thank you to everyone who's been playing, sharing feedback, reporting bugs, and sticking around. Even when I'm quiet, I'm still here, working on this crazy nuclear adventure.
+
+The reactor is still running. We're just preparing the next upgrade. ☢️
+
+See you in the control room!
+
+Iván.
+
+---
+
+P.S. And yes, I wrote this in Spanish and had an AI translate it into English. My English still needs a few patches too.
+
+=== [10/27/2026 11:43 PM] nightmare.night (announcements/announcements-page-1.html) [react:106] ===
+@Unknown User ⚠️ Discord Privacy Notice: Messages May Appear in Google Search Results
+
+Hello, everyone!
+
+Discord is rolling out a feature that allows messages from eligible public channels in Discoverable Servers to appear on the web and potentially in Google search results. This feature is enabled by default for adult users in the United States, with messages expected to begin appearing in search results around mid-December 2026.
+
+To make changes to your privacy, go to User Settings > Data & Privacy and disable "Show my message content from Discoverable channels on web pages."
+
+Since Nucleares is a Discoverable Server, this change applies to our community. We recommend reviewing your privacy settings, particularly if you share personal information in Discord messages. Please remember that opting out later may not immediately remove content that has already been indexed by search engines.
+
+For more information, see Discord's official announcement https://discord.com/blog/making-content-from-discoverable-servers-easier-to-discover
+[EMBED] Making Content from Discoverable Servers Easier to DiscoverStarting on November 16, 2026, conversations in Discoverable Servers will be easier to find for people searching the web. Admins can choose which channels are surfaced on the web. Private servers, DMs, and GDMs are not included.
+[ATTS] ["media/embed-thumbnails/50_Making_Content_from_Discoverable_Servers_Easier_to_Discover.png"]
+
+=== [06/04/2026 12:35 AM] nightmare.night (announcements/announcements-page-1.html) [react:38] ===
+@Unknown User We’re making a few changes to how @Unknown User  applications work moving forward.
+
+From now on, members will be able to apply for the Community Helper role through our ticket system once they reach the @Unknown User role at Level 20 in our server activity system.
+(This level may change depending on what we see as this program continues.)
+
+Our XP system works like this:
+
+"You earn a random amount of XP (between 20 and 30) for each message you send.
+The more active you are, the more XP you’ll earn - helping you climb the leaderboard!"
+
+(You can view your progress with !profile and the leaderboard here.  https://dyno.gg/leaderboard/1091525500138176522 )
+
+We decided to make this change to help ensure that people applying for Community Helper are active members of the community and are regularly engaging with other players throughout the server, especially within our game support channels. Community Helpers are meant to be people that others recognize as helpful, approachable, and consistently involved with the game and its community.
+
+Reaching @Unknown User doesn’t automatically guarantee acceptance, but it does open the ability to submit an application ticket at # unknown-channel for staff review.
+
+We appreciate everyone who spends their time helping others and contributing to the community every day, and we’re excited to see more members work toward the role.
+
+(Server Booster & Project Backer do have EXP boosts for this XP system, though in the grand scheme of things it is just a minor boost.) (edited)
+
+=== [04/01/2026 12:36 PM] nightmare.night (announcements/announcements-page-1.html) [react:401] ===
+📢 IMPORTANT ANNOUNCEMENT REGARDING GAME DIRECTION 📢
+
+Hello everyone,
+
+After many long meetings, and several heated debates, the developers, moderators, and community helpers have decided to announce a major change to the future of this server and Nucleares the game.
+
+Effective immediately, the Nucleares the Nuclear Power Plant Simulator will be transitioning into Nucleares the Coal Power Plant Simulator.
+
+This decision was not made lightly. Recent discourse in the energy world has shown us that nuclear is "too clean", "too efficient", and "has far too many numbers that require math". In response, we are embracing a more traditional, hands-on approach to power generation.
+
+What this means for you:
+
+- Uranium fuel rods will be replaced with good honest piles of coal. If it does not leave soot on your hands, it is not authentic.
+- Control rooms will now include a mandatory layer of dust for realism.
+- Meltdowns have been replaced with "management assures us the smoke is normal".
+- Safety briefings are now significantly shorter, mostly because nobody can see the slides anymore.
+- Discussions about waste storage will be simplified to "put it over there".
+
+We understand some of you may be concerned about this shift. Please know that coal has a proud history of being controversial, loud, and extremely confident despite the data. In many ways, it fits perfectly with internet discourse.
+
+For those worried about realism, do not worry. The game will include historically accurate features such as:
+- Budget cuts
+- Questionable air quality
+- A button labeled "This was cheaper in the short term"
+- A graph that goes up, regardless of what it represents
+
+Nuclear supporters, your feedback is important to us and will be carefully considered, acknowledged, and then placed into long-term storage.
+
+Coal supporters, welcome. We hope you enjoy the comforting warmth of inefficiency and polluted air.
+
+This change will roll out over the next 24 hours, or until someone remembers what day it is.
+
+Thank you all for being part of this community, and please remain calm.
+
+Happy April Fools. ☢️➡️ @Unknown User  (edited)
+
+=== [03/06/2026 12:04 PM] nightmare.night (announcements/announcements-page-1.html) [react:70] ===
+@Unknown User 
+*Minor Update to discord server operations*
+
+In an attempt to combat the influx of bot scams or general misconduct on the server, we've implemented a discreet and quick way to notify moderators about a rule breaking message or user in the discord.
+
+When you see one of these rule breaking messages, you can now notify moderators and myself about the message by right clicking on the message and clicking the following interaction
+
+- Abuse of this feature will result in removal of the ability to use it.
+
+
+If you notice any issues with this, please feel free to DM or tag @Nightmare
+[ATTS] ["media/attachments/47_image.png"]
+
+=== [02/10/2026 2:27 AM] nucleares (announcements/announcements-page-1.html) [react:44] ===
+📢 Co-op Mode – Beta Access Update
+
+With the latest update, access to the Co-op mode beta will be enabled progressively for all registered players.
+
+Please note the following:
+
+✅ Registration is now open to everyone directly from the game.
+
+❌ There is no longer any need to request access via private messages or Discord.
+
+🗓️ In this first rollout, all players who registered up to January 10 have been enabled.
+
+🔄 Access will continue to be expanded gradually in future activations.
+
+In the game’s main menu, you will now see an icon indicating whether Co-op mode is enabled for your account.
+
+👉 No action is required on your part:
+just register in the game and wait for the progressive activation.
+
+Thank you for your patience and for helping test the Co-op mode 🙌
+
+=== [01/07/2026 9:52 PM] nightmare.night (announcements/announcements-page-1.html) [react:6] ===
+> Please note that spots are limited, as the current Fusion account is a developer account.
+
+Spots are currently full. You will receive a email notifying you of your approval into the beta test when slots become available
+
+=== [12/04/2025 5:53 PM] nightmare.night (announcements/announcements-page-1.html) [react:31] ===
+To further celebrate this news, Nucleares is currently 15% off on steam! 
+
+If you haven't had the chance to pick it up yourself, or have a friend who might be interested, now is the perfect time to pick it up.
+
+https://store.steampowered.com/app/1428420/Nucleares/
+
+Almost to 5000 discord members!!!
+[EMBED] NuclearesWelcome to Nuclear Reactor Simulator, where you step into the shoes of a nuclear power plant operator tasked with managing one of the most complex and dangerous systems on Earth\. With the help of your AI\-powered Operational Assistant \(AO\), you’ll navigate the intricacies of reactor mechanics, balance energy production, and prevent catastrophi…Price$12.74Recommendations856
+[ATTS] ["media/embed-images/43_Nucleares.jpg"]
+
+=== [12/04/2025 12:00 PM] nucleares (announcements/announcements-page-1.html) [react:340] ===
+@Unknown User Big Announcement for the Nucleares Community! 🎉
+
+We’re thrilled to share some incredible news: MicroProse is now the official publisher of Nucleares. This is a major step forward for the project,  one that brings new opportunities, resources, and visibility to the game.
+
+I want to give a heartfelt thank-you to everyone here. Your feedback, bug reports, ideas, testing sessions, and enthusiasm have been essential. This community has helped shape Nucleares into something far better than one person could build alone.
+
+As we move into this new chapter, development will continue stronger than ever. There’s a lot ahead: updates, improvements, surprises, and I’m excited to share it all with you.
+
+Thank you for being part of this journey. The best is still to come. 🚀
+
+=== [02/08/2025 6:29 PM] nucleares (announcements/announcements-page-1.html) [react:556] ===
+@Unknown User The game has been updated to version 2.0!
+
+Huge thanks to everyone who made this possible, but especially to G/A—whose knowledge and patience constantly help me improve. You all know them well; they never leave a single question unanswered, no matter how many times the same one gets asked. And to Faurana, who always runs the most detailed tests and analyses. To Nightmare, who makes this Discord possible. And to B-Phoenix—without whose core model, I wouldn’t have dared to rewrite half the game. And, of course, to everyone who supports through Patreon. Thanks to them, I’ve been able to start adding assets, models, and third-party solutions to the game, slowly making it look less rough and unpolished compared to the early versions.
+
+The good news is that Nucleares is now fully modular, which means we can start thinking about other reactor models! There are many improvements that didn’t make it into this update but are already in the works. They won’t be as big, and they won’t take as long, so hopefully, we’ll get back to weekly or biweekly updates.
+
+Nucleares isn’t a super-realistic nuclear reactor simulator, nor does it aim to be. There are plenty of those on Roblox, and some are amazing—but none let you suit up in an anti-radiation suit and explore a functioning plant under the watchful eye of a robot with questionable intentions.
+
+That said, I should mention that some of the changes in this version make the game a bit more complex. In previous versions, the steam generator pretty much balanced itself, and a single fuel block with a set of control rods was all you needed. That won’t be the case anymore. So please, take a look at the blog, the manual, and the FAQ post—it’ll save you a lot of headaches!
+
+We ran a ton of tests and fixed a lot of bugs, but I won’t be surprised if new ones pop up once you start playing. The long-time players know how it goes: no matter how many bugs appear, they’ll all get fixed (sometimes sooner, sometimes later, but fixed nonetheless).
+
+Hope you enjoy it!
+
+=== [12/27/2024 7:00 AM] nightmare.night (announcements/announcements-page-1.html) [react:350] ===
+@Unknown User The final stretch is upon us for Version 2. We're happy to announce that we are in the final stages of testing the preliminary version, and once it is verified that backwards compatibilities for saves is good, alongside some other minor feature testing/modifications, we will have either the release date, or well, the version update for you all to enjoy. 
+
+A huge thank you to all of our @Unknown User for assisting in the testing and refinement of the preliminary build.
+
+We look forward to sharing it all with you.
+
+As well, from the Nucleares Team, myself, and The Community Moderators and Helpers, 🎄 Happy Holidays and/or Happy New Year 🎊
+[ATTS] ["media/attachments/40_image.png", "media/attachments/40_image-2.png"]
+
+=== [12/01/2024 7:41 AM] nightmare.night (announcements/announcements-page-1.html) [react:206] ===
+(no content)
+[ATTS] ["media/attachments/39_Sin_titulo2-1.png"]
+
+=== [2024-12-01] nightmare.night (announcements/announcements-page-1.html) [react:123] ===
+@Unknown User @Unknown User Version 2 Teaser  
+
+Been awhile since the last update huh? I would like to just clear the air as I've been noticing quite the desire for the next version of the game, or an update to it's status. Allow me to give you a taste.
+
+Now, as our Patreon Supporters have been aware, (And a huge thank you to all of our patreon supporters), they have been carefully experimenting and bug testing the preliminary versions of the game to ensure that it is truly ready for public release. This update, being one of the largest that Nucleares has seen in quite some time, has been a total rework of what you know now, and enhancing the nuclear simulation you're all aware of. I personally am excited to see what this version of Nucleares will bring to you all and what you all will think of it. As we move along we'll be showing some teasers of different features you may come to love.
+
+A personalized thank you to @Nucleares for the insane amount of hard work they've been putting into this rework and being the sole developer behind this project. Truly a labor of love game. Happy to of been supporting this community this game has created for all this time, back from the mere 100 members a year ago, to now nearly 3,500 members.
+
+If you're interested yourself in seeing this preliminary version of the game and helping us test it, please feel free to check out our Patreon at https://www.patreon.com/Nucleares and consider supporting Nucleares. This is your easiest route for gaining access to the preliminary version.
+-# There are other ways to gain access, just make sure you steer clear of @AO  (edited)
+[EMBED] Get more from Nucleares on PatreonWe are creating the most enjoyable Nuclear Operator Simulator
+[ATTS] ["media/embed-thumbnails/38_Get_more_from_Nucleares_on_Patreon.png"]
+
+=== [09/26/2024 1:22 AM] nightmare.night (announcements/announcements-page-1.html) [react:19] ===
+There we go
+
+=== [2024-09-26] nightmare.night (announcements/announcements-page-1.html) [react:50] ===
+lol hit enter too quick
+
+=== [2024-09-26] nightmare.night (announcements/announcements-page-1.html) [react:5] ===
+@Unknown User The # rules have been updated to reflect recent changes. This includes the following:
+
++Rule 10
++Do not use Masked Links. This is to prevent the ability for compromised accounts to post scam links if they slip through discord's security.
+https://support.discord.com/hc/en-us/articles/210298617-Markdown-Text-101-Chat-Formatting-Bold-Italic-Underline#h_01H53FJBNB9B5RT9M1M9V1EQ7W (edited)
+
+=== [07/29/2024 2:45 AM] nightmare.night (announcements/announcements-page-1.html) [react:21] ===
+@Unknown User Interested in getting pinged for when a Nucleares Content Creator posts a video/stream? 
+
+We've added a role called @Unknown User for @Unknown User to ping when they post a Nucleares related video/stream in # videos-n-streams.
+
+(Content Creators are only authorized to ping this role once for every one instance of a video/stream.)
+
+If you're interested in this role, please head over to <id:customize>! (edited)
+
+=== [07/15/2024 1:37 AM] nightmare.night (announcements/announcements-page-1.html) [react:59] ===
+@Unknown User The # rules have been updated to reflect recent changes. This includes the following:
+
++Rule 9
++No religion or political discussion besides that of related Nuclear Power law/policy. This will be up to moderator discretion on what crosses the line.
+
++Golden Rule
++If you see something against the rules or something that makes you feel unsafe, let staff know. We want this server to be a welcoming space!
+
+While we understand having healthy political discussion is necessary for a good operating society, it has no place in a discord server surrounding nuclear power and Nucleares the game.
+
+=== [07/12/2024 1:24 AM] nightmare.night (announcements/announcements-page-1.html) [react:36] ===
+(no content)
+[ATTS] ["media/attachments/32_Screenshot_20240711-192043_Discord.jpg"]
+
+=== [2024-07-12] nightmare.night (announcements/announcements-page-1.html) [react:37] ===
+@Unknown User Several compromised accounts/Scammers have joined the discord and have been asking for Xbox codes. 
+
+If you have received one of these please report it to discord and to me (via DMs or ping) as soon as possible please. (edited)
+[ATTS] ["media/attachments/31_image.png"]
+
+=== [05/21/2024 5:49 AM] nightmare.night (announcements/announcements-page-1.html) [react:0] ===
+(Additionally discord has taken action automatically so you might notice that DMs to each other on this discord have been limited)
+
+=== [2024-05-21] nightmare.night (announcements/announcements-page-1.html) [react:66] ===
+@Unknown User A scammer has been spotted in our midst and has been smited with hammers. Please do report users that ask if said steam profile is your steam profile and simply block them. 
+
+If you have any questions, feel free to ping me in # community-general
+
+=== [04/08/2024 8:56 PM] nightmare.night (announcements/announcements-page-1.html) [react:0] ===
+@Unknown User
+
+=== [2024-04-08] nightmare.night (announcements/announcements-page-1.html) [react:74] ===
+(no content)
+
+=== [01/17/2024 1:55 AM] nightmare.night (announcements/announcements-page-1.html) [react:30] ===
+@Unknown User We've changed things around a little bit due to a few suggestions for focused discussion. General-Chat has been renamed to # community-general. This will be the channel to just chat with the community about other things.
+
+# nucleares-general has been added for all nucleares related general chat, and has been put under the nucleares category.
+
+=== [01/10/2024 8:39 PM] nightmare.night (announcements/announcements-page-1.html) [react:41] ===
+@Unknown User We need emojis and stickers. Making a thread here for all to suggest and discuss future emojis and stickers for the Nucleares Discord.
+
+=== [12/06/2023 1:18 AM] nightmare.night (announcements/announcements-page-1.html) [react:117] ===
+@Unknown User Seeing as we've been getting a increase of concerning DMs, the following https://ptb.discord.com/channels/1091525500138176522/1092571098308161616 addition has been made:
+
+Rule 8
+Please do not ask for or distribute any known confidential / private proprietary information or documents.
+
+If you cannot get it through normal means of google, don't ask for it from someone here. (edited)
+
+=== [12/02/2023 8:08 AM] nightmare.night (announcements/announcements-page-1.html) [react:7] ===
+Congrats to the winners of the 1000+ member giveaway! @Unknown User Please contact me via my DMs before 6 December 2023 at 1:00 to redeem either your reward of $10 steam gift card or a Nucleares Key.
+
+=== [12/02/2023 6:31 AM] AO (announcements/announcements-page-1.html) [react:17] ===
+Congratulations @ATAT072, @HPringles, @crashandburn, @Phunyun, @Le Kouign Amann, you won Celebration of 1000+ members!!
+
+=== [12/01/2023 5:58 PM] nightmare.night (announcements/announcements-page-1.html) [react:19] ===
+@Unknown User Last chance to enter for the giveaway above. Ends today at 6:30 (edited)
+
+=== [11/25/2023 7:32 AM] nightmare.night (announcements/announcements-page-1.html) [react:67] ===
+@Unknown User A huge thanks to everyone who has made this community possible. A celebration of 1000+ members in very much in-order as we continue to improve and enjoy nucleares together. Each of you have made this community special, and enjoyable for this niche and complicated subject of Nuclear Power.
+
+A celebration is in order, and for such we are doing a giveaway as you can see above. Please, feel free to enter and read more.
+
+A huge thank you to @Nucleares for making all of this possible and being the excellent dev he is. The continuous development and improvements to the game we so dearly enjoy. 
+
+Another huge thank you to @Krut888 @Lula and @G/A for helping me and Nucleares for each part of development and management of the community.
+
+=== [11/25/2023 7:31 AM] AO (announcements/announcements-page-1.html) [react:0] ===
+@Unknown User A Giveaway is starting! (edited)
+[EMBED] Celebration of 1000+ members!As a huge thanks and celebration for hitting the 1000+ members milestone, we would like to celebrate by doing a giveaway. Five lucky participants will be given a choice of either of the two:
+
+A copy of Nucleares to either enjoy or gift on.
+
+A $10 steam gift card.
+
+A huge thank you to everyone who has made this community possible, and helped in the future development of Nucleares.Time Remaining2 December 2023 at 6:31 (Timer)Hosted By@Nightmare5 winners | Ends At02/12/2023, 06:30:59
+[ATTS] ["media/embed-images/19_Celebration_of_1000_members.jpg"]
+
+=== [11/24/2023 12:29 AM] nightmare.night (announcements/announcements-page-1.html) [react:26] ===
+@Unknown User We are still looking for more community helpers for those who are interested in helping us moderate the discord community. Please feel free to contact my DMs if interested.  
+
+Looking for individuals that are interested in helping the players of Nucleares, and being available for those who need help in # help-and-questions
+
+Helpers who have been seen proactively helping are extended an offer of being a moderator after being a helper for a while.
+
+Thanks!
+
+=== [11/22/2023 12:24 PM] nightmare.night (announcements/announcements-page-1.html) [react:50] ===
+Nearing 1000 members. Y’all are crazy
+
+=== [10/17/2023 11:55 PM] nightmare.night (announcements/announcements-page-1.html) [react:0] ===
+(Also for side note, DMs from this server are disabled for two hours as we've had reports of spam dms from users. No action needed. Don't click on suspicious links)
+
+=== [2023-10-17] nightmare.night (announcements/announcements-page-1.html) [react:0] ===
+🍞
+
+=== [2023-10-17] nightmare.night (announcements/announcements-page-1.html) [react:8] ===
+@Unknown User We now have a channels for specifically discussing Nuclear Power Theory and all things surrounding IRL discussion of it. Feel free to head to <id:customize> for @Unknown User
+
+=== [09/11/2023 5:48 AM] nightmare.night (announcements/announcements-page-1.html) [react:0] ===
+As well, the ping roles have been moved to <id:customize>
+
+=== [09/11/2023 5:39 AM] nightmare.night (announcements/announcements-page-1.html) [react:0] ===
+@Unknown User The discord now has international channels. Albeit I cannot express this in those languages, they are available here: <id:customize>
+
+=== [08/27/2023 2:52 AM] nucleares (announcements/announcements-page-1.html) [react:0] ===
+@Unknown User Please read the game blog before loading a save progress after this update. It is recommended to do an emergency stop right after loading a saved progress.
+
+=== [07/08/2023 8:04 AM] nightmare.night (announcements/announcements-page-1.html) [react:0] ===
+@Unknown User I finally made the role for being only pinged for updates to Nucleares. @Unknown User  This will most commonly be posted in # dev-log when a changelog is posted.
+
+You can get the role at # unknown-channel
+
+=== [07/03/2023 10:26 PM] nucleares (announcements/announcements-page-1.html) [react:19] ===
+@Unknown User After nearly two months, the update has finally arrived, enabling the cooperative mode! However, it is currently disabled to allow for testing and stabilization of all the changes. Please be patient during this period, as there have been numerous modifications at the player level (the simulator engine remains unchanged, only the character and its interactions have been modified), and some improvements have been implemented, including visual assistance for operating switches.
+
+The character control routine has also undergone a complete rewrite: camera movement is now optional, and the camera jump bug (also known as the zero-day bug) has been fixed.
+
+The outdoor environment has been temporarily disabled due to the buggy nature of the libraries used and the lack of optimization (in fact, performance worsens with each build). It will be reintroduced shortly, but the outdoor setting will be different: smaller in size and less populated.
+
+For those interested in participating in the cooperative mode tests, please send a private message. These tests will be preliminary and mainly focused on evaluating performance, with limited gameplay elements.
+
+=== [06/22/2023 2:59 AM] nightmare.night (announcements/announcements-page-1.html) [react:0] ===
+@Unknown User Need some help in deciding what would be best for you all in terms of being notified in the discord about updates in the future. Poll above will decide.
+
+=== [06/22/2023 2:58 AM] AO (announcements/announcements-page-1.html) [react:41] ===
+(no content)
+[EMBED] Should we create a separate role for pinging about game updates or just ping “ping for announcements”1️⃣ Create a role named “Ping for Updates”
+
+2️⃣ Just ping “Ping for Announcements”Poll by nightmare.night#022/06/2023, 02:58:48
+
+=== [06/19/2023 3:07 AM] nightmare.night (announcements/announcements-page-1.html) [react:4] ===
+@Unknown User A AI FAQ bot has been enabled for the # help-and-questions channel that we will be helping test. This bot uses Ai to understand the question being asked, and if any of our pre-defined questions are involved, the bot will answer with a a answer we have provided. Hopefully this will help aid in flushing out repeated questions and help you get a answer faster.
+
+Additionally, we have added a @Unknown User role. We are looking for individuals who want to help the community with answering common questions about Nucleares, but aren't necessarily interested in moderating the discord. This role will be helpful in verifying individuals who have a solid understanding of the game's mechanics, and will be able to cooperate with Nucleares Dev and myself in making more FAQ entries to better help those who need help. If you are interested, please DM @Nightmare with a quick letter of interest. (edited)
+
+=== [06/10/2023 2:02 AM] nightmare.night (announcements/announcements-page-1.html) [react:11] ===
+eh I’ll torture you all with a @here
+
+=== [2023-06-10] nightmare.night (announcements/announcements-page-1.html) [react:20] ===
+@Unknown User We’ve officially hit over 200 members! You all are turning Nucleares into the amazing game and community that it is today. And a huge thank you to @Nucleares for all the work he puts into making such a wonderful project, that we all enjoy so much. Please join me in thanking big boss in # community-general !!!
+
+=== [05/22/2023 6:58 AM] nightmare.night (announcements/announcements-page-1.html) [react:0] ===
+Number of Attachments allowed has been increased to 7. Sorry for the inconvenience to those who @AO went after
+
+=== [05/16/2023 11:35 PM] nucleares (announcements/announcements-page-1.html) [react:0] ===
+@Unknown User Thanks to Polonium209 now all German-speaking players have the game fully translated.  Thank you so much!!  I know it wasn't easy!!
+
+=== [04/24/2023 2:44 AM] nightmare.night (announcements/announcements-page-1.html) [react:21] ===
+@Unknown User We've made it to 100 members! Absolutely excited for how much this community has grown. Looking forward to the future of Nucleares. Maybe a giveaway to come???
+[ATTS] ["media/attachments/1_image.png"]
+
+=== [04/04/2023 12:21 AM] nightmare.night (announcements/announcements-page-1.html) [react:0] ===
+Welcome to the Nucleares Discord! Important announcements regarding the community and game will be posted here and pinged using the "Ping for Announcements" role found in # unknown-channel. 
+
+Feel free to explore, and keep an eye on # dev-log for any updates! (edited)
+
+=== [01/12/2024 4:06 AM] hex484558 (announcements/threads/ping_for_announcements_we_need_emojis_1194727148976623626.html) [react:0] ===
+Best emojis
+
+=== [2024-01-12] hex484558 (announcements/threads/ping_for_announcements_we_need_emojis_1194727148976623626.html) [react:0] ===
+(edited)
+
+=== [01/11/2024 8:37 AM] jaundice_cyber_pilot (announcements/threads/ping_for_announcements_we_need_emojis_1194727148976623626.html) [react:0] ===
+correction: doom diatlov
+
+=== [01/11/2024 8:32 AM] nightmare.night (announcements/threads/ping_for_announcements_we_need_emojis_1194727148976623626.html) [react:0] ===
+was already suggested. waiting on sound file dump from dev
+
+=== [01/11/2024 6:53 AM] vorox97 (announcements/threads/ping_for_announcements_we_need_emojis_1194727148976623626.html) [react:0] ===
+Delicious feed water
+[ATTS] ["../media/attachments/87_20221214_003540.png"]
+
+=== [01/11/2024 5:37 AM] jaundice_cyber_pilot (announcements/threads/ping_for_announcements_we_need_emojis_1194727148976623626.html) [react:0] ===
+kinda off-topic, but nucleares sounds into discord's soundboard (edited)
+
+=== [01/11/2024 4:10 AM] krut888 (announcements/threads/ping_for_announcements_we_need_emojis_1194727148976623626.html) [react:0] ===
+amazing
+
+=== [01/11/2024 2:35 AM] nightmare.night (announcements/threads/ping_for_announcements_we_need_emojis_1194727148976623626.html) [react:0] ===
+beautiful
+
+=== [01/10/2024 10:56 PM] tangogow (announcements/threads/ping_for_announcements_we_need_emojis_1194727148976623626.html) [react:0] ===
+all in here + gifs
+[ATTS] ["../media/attachments/83_nucleares_emote.zip"]
+
+=== [2024-01-10] tangogow (announcements/threads/ping_for_announcements_we_need_emojis_1194727148976623626.html) [react:0] ===
+(no content)
+[ATTS] ["../media/attachments/82_heatitup.png"]
+
+=== [2024-01-10] tangogow (announcements/threads/ping_for_announcements_we_need_emojis_1194727148976623626.html) [react:0] ===
+(no content)
+[ATTS] ["../media/attachments/81_lessrodsmorepower.png"]
+
+=== [2024-01-10] tangogow (announcements/threads/ping_for_announcements_we_need_emojis_1194727148976623626.html) [react:0] ===
+(no content)
+[ATTS] ["../media/attachments/80_notbadnotterrible.png"]
+
+=== [2024-01-10] tangogow (announcements/threads/ping_for_announcements_we_need_emojis_1194727148976623626.html) [react:0] ===
+(no content)
+[ATTS] ["../media/attachments/79_blowitup.png"]
+
+=== [2024-01-10] tangogow (announcements/threads/ping_for_announcements_we_need_emojis_1194727148976623626.html) [react:0] ===
+(no content)
+[ATTS] ["../media/attachments/78_36roentgen.png"]
+
+=== [2024-01-10] tangogow (announcements/threads/ping_for_announcements_we_need_emojis_1194727148976623626.html) [react:0] ===
+oppenheimer
+[ATTS] ["../media/attachments/77_oppenheimer.png"]
+
+=== [2024-01-10] tangogow (announcements/threads/ping_for_announcements_we_need_emojis_1194727148976623626.html) [react:0] ===
+sad diatlov
+[ATTS] ["../media/attachments/76_sadDiatlov.png"]
+
+=== [2024-01-10] tangogow (announcements/threads/ping_for_announcements_we_need_emojis_1194727148976623626.html) [react:0] ===
+happy diatlov (edited)
+[ATTS] ["../media/attachments/75_happyDiatlov.png"]
+
+=== [2024-01-10] tangogow (announcements/threads/ping_for_announcements_we_need_emojis_1194727148976623626.html) [react:0] ===
+diatlov (edited)
+[ATTS] ["../media/attachments/74_diatlov.png"]
+
+=== [01/10/2024 10:15 PM] silentstorm888 (announcements/threads/ping_for_announcements_we_need_emojis_1194727148976623626.html) [react:0] ===
+(no content)
+[ATTS] ["../media/attachments/73_Better_AO.png"]
+
+=== [01/10/2024 9:23 PM] buggy_ling (announcements/threads/ping_for_announcements_we_need_emojis_1194727148976623626.html) [react:0] ===
+I need someone to make a  of AO
+
+=== [01/10/2024 9:20 PM] alepouna (announcements/threads/ping_for_announcements_we_need_emojis_1194727148976623626.html) [react:0] ===
+(no content)
+
+=== [01/10/2024 8:55 PM] radiumcookie (announcements/threads/ping_for_announcements_we_need_emojis_1194727148976623626.html) [react:0] ===
+:bruh:
+[ATTS] ["../media/attachments/70_imagte.png"]
+
+=== [01/10/2024 8:53 PM] makuru.org (announcements/threads/ping_for_announcements_we_need_emojis_1194727148976623626.html) [react:0] ===
+:neofox-science:
+
+=== [2024-01-10] makuru.org (announcements/threads/ping_for_announcements_we_need_emojis_1194727148976623626.html) [react:0] ===
+(no content)
+[ATTS] ["../media/attachments/68_neofox_science_2048.png"]
+
+=== [01/10/2024 8:47 PM] ollieoatmeal (announcements/threads/ping_for_announcements_we_need_emojis_1194727148976623626.html) [react:0] ===
+more AO expressions
+
+=== [01/10/2024 8:47 PM] acfreedom3130 (announcements/threads/ping_for_announcements_we_need_emojis_1194727148976623626.html) [react:0] ===
+(edited)
+
+=== [2024-01-10] acfreedom3130 (announcements/threads/ping_for_announcements_we_need_emojis_1194727148976623626.html) [react:0] ===
+Playing Nucleares be like:
+
+=== [01/10/2024 8:43 PM] hiphopserver (announcements/threads/ping_for_announcements_we_need_emojis_1194727148976623626.html) [react:0] ===
+Nuclear siren thats it
+
+=== [01/10/2024 8:42 PM] cheatcodegaming (announcements/threads/ping_for_announcements_we_need_emojis_1194727148976623626.html) [react:3] ===
+If we can have a soundboard, I'd love to have some AO voicelines or the "Warning: Danger Alarm"
+
+=== [01/10/2024 8:41 PM] shush._._. (announcements/threads/ping_for_announcements_we_need_emojis_1194727148976623626.html) [react:0] ===
+where is meth tutorial sticker
+
+=== [01/10/2024 8:41 PM] hiphopserver (announcements/threads/ping_for_announcements_we_need_emojis_1194727148976623626.html) [react:0] ===
+when visitor enters u1
+
+=== [01/10/2024 8:40 PM] shush._._. (announcements/threads/ping_for_announcements_we_need_emojis_1194727148976623626.html) [react:0] ===
+damn
+
+=== [01/10/2024 8:39 PM] leefosartscorner (announcements/threads/ping_for_announcements_we_need_emojis_1194727148976623626.html) [react:0] ===
+there
+
+=== [01/10/2024 8:39 PM] shush._._. (announcements/threads/ping_for_announcements_we_need_emojis_1194727148976623626.html) [react:1] ===
+exploding reactor
+
+=== [01/10/2024 8:39 PM] nightmare.night (announcements/threads/ping_for_announcements_we_need_emojis_1194727148976623626.html) [react:0] ===
+@Unknown User We need emojis and stickers. Making a thread here for all to suggest and discuss future emojis and stickers for the Nucleares Discord.
+

@@ -1,0 +1,882 @@
+=== dev_log/threads/patch_notes_v_2_2_24_191_1385761309412294676.html | [06/21/2025 1:20 AM] nucleares ===
+- Fixed the steam visual effect on the cooling towers even without water circulation.
+- Fixed the bug causing high oil consumption when the circulation pumps were turned on.
+- Fixed visual bug in the green light for accessing the core.
+- Fixed the bug accessing the stairs in Loop 2 inside the containment building.
+- Fixed the bug in the initial objective to find the generator set.
+- Fixed bug in primary circuit speed indicator when pump speed is set to 0 (zero).
+- Fixed bug with pressurizer heater wear not showing up in maintenance report.
+- Fixed bug that prevented AO from properly accessing your charger.
+- Fixed bug that allowed reactor hatches to be opened when thermal control was active.
+- Fixed an issue where the water in the external vessel could be seen from the core's interior surveillance camera.
+- Fixed color coding in the maintenance report (KerballOne).
+- Fixed labels on alarm lights that sometimes appeared with the text cut off at the last letter.
+- Fixed bug with erratic sun movement.
+- Fixed flickering of some transparent elements and icons in the interface.
+- Added condenser vacuum circuit in control room: diagram, valve panel and controls.
+- Added 3D model of condenser vacuum pump.
+- Added 3D model of air ejector.
+- Added new gauges to monitor the liquid and vapor balance within the evaporators.
+- Added new gauge to monitor the liquid and vapor balance within the condenser.
+- Added a control in game settings for the maximum number of days of stats to save.
+- Added an option in the game settings to adjust the zoom smoothing level.
+- Added an option in the game settings to adjust the level of player movement smoothing.
+- Adjusted evaporation and condensation calculations within the condenser [2]. More info at https://nuclearesgame.blogspot.com/2025/05/condenser.html
+- Modified autosave to always overwrite the same file (optional in game settings).
+- Improved zoom system to make it smoother and ensure proper functionality on setups with high resolutions and refresh rates.
+- Improved player control to make movements and camera rotation smoother.
+- Improved avatar hand movement and positioning on objects to make it smoother.
+- Improved Service Compliance Demand chart vertical scale on first hour of the day (KerballOne).
+- Improved the refresh rate of the number panels.
+- Redesigned the evaporator control panel.
+- Removed the Stats in Memory option from the game settings, as disabling it to save memory renders the game unplayable on almost any setup.
+- Removed the limit on the number of products per order.
+- Made several refactorings to the game core to improve performance and memory usage.
+
+WBSERVER
+
+- Fix autostart of webserver (KerballOne).
+- Fix STEAM_GEN variables for not-installed steam generators (GHXX). 
+- Add STEAM_GEN_X_RETURN_FLOW_PLUS_CONDENSED variable (GHXX).
+- Add WEBSERVER_BATCH_GET for getting multiple variables at once (GHXX).
+- Webserver fixed error handling in some Set endpoints
+- Webserver renamed switch Variables to indicate if they are from a switch
+- Webserver added pipe volume/capacity and pump state data to VALVE_PANEL_JSON
+
+=== dev_log/threads/patch_notes_v_2_2_24_192_1386185731323461692.html | [06/22/2025 5:27 AM] nucleares ===
+- Fixed bug in boron filter pump.
+- Fixed bug that prevented the truck from unloading.
+
+=== dev_log/threads/patch_notes_v_2_2_25_193_1386393655044079696.html | [06/22/2025 7:13 PM] nucleares ===
+- Fixed the zero display of the resistance bank capacity after loading a saved progress.
+- Fixed the issue with massive short circuits when loading a saved progress.
+- Fixed the issue with the reactivity meter, which had become inaccurate.
+- Fixed the bug in the balance gauges where the needle would move off the scale.
+
+=== dev_log/threads/patch_notes_v_2_2_25_194_1387928142492209252.html | [06/27/2025 12:50 AM] nucleares ===
+- Fixed a bug that caused accelerated wear on the vacuum pump and ejector.
+- Fixed a bug with surveillance cameras and the rain effect.
+- Fixed a bug in the Machines and Upgrades app where the selection buttons would sometimes remain active.
+- Fixed the bug with pressurizer heater wear not showing up in maintenance report [2].
+- Fixed the bug of the missing door opening control panel in the Turbine Room.
+- Fixed a bug where the trophy room doors would not open when loading a saved progress without energy.
+- Fixed bug in audits repeated on consecutive days.
+- Fixed bug in external power supply cutoff information.
+- Fixed an autosave issue when the option to always overwrite the same file was selected.
+- Added a message history to the tablet communications app.
+- Adjusted cable resistance to prevent frequent failures due to lack of maintenance.
+
+=== dev_log/threads/patch_notes_v_2_2_25_195_1393042422111666336.html | [07/11/2025 3:33 AM] nucleares ===
+- Fixed an issue with the Air Ejector not showing up in maintenance reports.
+- Fixed the description of the task for emptying radioactive waste storage devices.
+- Fixed an autosave issue when the option to always overwrite the same file was selected [2].
+- Added the "Improved condensation" upgrade to the Condenser.
+- Added a gauge and graph to monitor water saturation temperature. 
+- Added an alarm when the water temperature exceeds the saturation temperature.
+- Rehabilited the sprinkler system.
+- Modified cable resistance to prevent frequent failures due to lack of maintenance [2].
+- Improved AO pathfinding.
+- Improved scrolling of the maintenance report.
+- Improved the internal effect of the cooling towers.
+- Improved the stirring effect of the water when the reactor is in operation.
+- Improved pressure calculations inside the pressurizer when the water temperature is very high.
+
+=== dev_log/threads/patch_notes_v_2_2_25_198_1403807572481278033.html | [08/09/2025 8:30 PM] nucleares ===
+- Fixed bug in the capacity and condensation speed of the condenser (at 0.1 BAR).
+- Fixed bug that prevented AO from properly accessing your charger [2]. 
+- Fixed bug in balance meter scale, where the needle was not correctly positioned on the value it was supposed to represent.
+- Fixed bug in the maintenance report where the air ejector was not displayed even if it was severely worn.
+- Fixed bug where footsteps would sometimes make a repetitive sound when going down stairs.
+- Fixed bug when activating the tablet, which in some cases caused the player to block.
+- Fixed bug with hand rotation after operating some switches.
+- Fixed bug in the crane when performing automated tasks, where it indicated that it was not possible to do so because the clamp was not empty.
+- Fixed the orientation of the selectors, and a fluorescent mark has been added to make their position easier to distinguish.
+- Fixed bug in the settings menu where the "reboot required" option was triggered even if a mandatory value had not been changed.
+- Fixed bug in the screen resolution dropdown combo box so that it doesn't display duplicate resolutions or aspect ratios not supported by the game.
+- Fixed bug that allowed zooming with inventory open.
+- Fixed bug with the music volume in some areas of the game, which could no longer be heard after being muted.
+- Added the option FROZEN TIME to the game, so that it is possible to stop time to analyze the situation.
+- Added scale manual adjustment buttons to the balance meters.
+- Added new instructions to AO to warn the operator of potentially dangerous situations.
+- Modified the alarm acknowledge button so that it also disables the red lights.
+- Improved AO pathfinding.
+- Improved the wet effect outdoors when it rains.
+- Improved performance and transition of dynamic lights in some sectors.
+- Improved textures of the condenser building access tunnel to match the containment building.
+- Improved the smoke and fire effect on the electric turbines, dosing pumps and freight pumps.
+- Implemented a new optional volumetric lighting effect when dynamic lights are active.
+- Saving progress while the crane is performing a task has been restricted (temporarily, until the final fix is ready).
+
+=== dev_log/threads/patch_notes_v_2_2_25_199_1404189222595727520.html | [08/10/2025 9:46 PM] nucleares ===
+- Fixed performance drop when disabling volumetric lights.
+- Fixed performance drop when going outside with volumetric lights active.
+- Fixed bug in security camera image when motion blur was active.
+
+=== dev_log/threads/patch_notes_v_2_2_25_200_1404616250918834297.html | [08/12/2025 2:03 AM] nucleares ===
+- Fixed bug where the motion blur effect was not activating correctly.
+- Fixed bug where starting a new game with the chemistry module enabled was impossible.
+- Modified the chemical module warning box so that it is not repetitive.
+
+=== dev_log/threads/patch_notes_v_2_2_25_201_1406373662936010952.html | [08/16/2025 10:26 PM] nucleares ===
+- Fixed bug where the ejector retention tank was not showing in the maintenance report.
+- Fixed bug in the tablet app for manual crane control where drop-down lists were not displayed correctly.
+- Fixed bug in the description of the external reservoir freight pump control switch.
+- Fixed bug in the control box for the access door to the connecting corridor with the condenser building.
+- Fixed bug that prevented water and other atmospheric effects from being visible when the player was outside.
+- Fixed bug in PiP camera image when motion blur was active.
+- Fixed bug with control rod indicators, which sometimes displayed information even when there was no power.
+- Normalized fonts used in the game to maximize their screen size, making them easier to read.
+- Added support for Cyrillic characters. Experimental Russian translation included. Does not include voices or subtitles
+- Added support for simplified Chinese characters. Experimental simplified Chinese translation included. Does not include voices or subtitles.
+- Added a Condenser upgrade to improve its heat dissipation and cooling capacity.
+- Added a lever to perform a manual scram directly from the motors controlling each bank of control rods.
+
+=== dev_log/threads/patch_notes_v_2_2_25_202_1406681595951317072.html | [08/17/2025 6:50 PM] nucleares ===
+- Fixed bug of dark reflection on some texts depending on camera angle.
+- Fixed bug with missing translation of resistance bank panel.
+- Fixed bug in the tablet maintenance app where scrolling text would exceed the visual limits.
+- Fixed bug with the fuel loading time of generator sets, where it was not affected by the game speed.
+- Fixed bug of AO reporting false danger situations right after loading saved progress.
+- Fixed several out-of-bounds translations (English).
+
+=== dev_log/threads/patch_notes_v_2_2_25_203_1406800048989278259.html | [08/18/2025 2:41 AM] nucleares ===
+- Fixed an issue with alarm panels where the corresponding light was not turning on.
+
+=== dev_log/threads/patch_notes_v_2_2_25_204_1_2_1456775651808772306.html | [01/02/2026 11:26 PM] nucleares ===
+- Improved the credit payment message for clearer information on the due date and default status.
+- Improved the wet effect on the exterior when it is raining.
+- Improved core moderation modeling: coolant fill level now affects neutron moderation more realistically, with a sharper loss of moderation at low core water levels.
+- Improved fuel temperature accumulation: heat buildup now reflects reduced cooling and decay heat effects, increasing core damage risk when coolant levels are insufficient.
+- Optimized external object activation when going outside to reduce performance impact.
+- Optimized on-screen text to reduce resource consumption.
+- Optimized simulated water occlusion to reduce resource consumption.
+- Optimized the overall control of dynamic lighting.
+- Optimized the transition of dynamic lighting, including intensity, activation, and interaction with volumetric lighting.
+- New tree assets with higher quality and better performance.
+- The Dyatlov Spirit option was exposed in the AO settings (now disabled by default), because AO commentary was sometimes confusing for players.
+- The minigames were reinstated for special dates, starting with Christmas.
+
+Cooperative mode: Fusion 2.0 Implementation [Experimental]
+
+- Can create rooms (public or private).
+- Fully operate the reactor from the control room.
+- All panels, monitors, lights, gauges, regulators, and switches are working.
+- Core visual effects were synchronized.
+
+Pending Co-op Mode Issues:
+
+- Clients can’t see or operate AO or the crane.
+- Clients can’t use the tablet.
+- Clients aren’t fully animated yet.
+- Clients can’t handle objects.
+- Not all visual effects are synchronized.
+
+=== dev_log/threads/patch_notes_v_2_2_25_204_2_2_1456775545823170753.html | [01/02/2026 11:25 PM] nucleares ===
+- Fixed an issue in AO where it triggered false hazard alerts in the condenser.
+- Fixed an error in AO pathfinding, where the agent sometimes could not reach certain points.
+- Fixed an error in the lighting of the protective suit container, which sometimes turned off depending on the camera angle.
+- Fixed the exaggerated silver effect on tree leaves at night.
+- Fixed an issue that prevented the evaporator from being analyzed directly from the tablet.
+- Fixed an issue with turbine damage textures not being restored after repair.
+- Fixed a bug where the balance meter scale color sometimes failed to update.
+- Fixed an error in the labels on the fuel bay hatch opening and closing panels.
+- Fixed an issue where Russian and Chinese characters appeared as squares in several UI elements, including the ‘Continue Game’ menu, the ‘Loading progress’ message, and the inventory.
+- Fixed a bug that caused the saved progress list to remain stuck on the screen if the player clicked on continue progress and then on new game.
+- Fixed the flickering in the intensity of the shadows that occurred when going outside.
+- Fixed the visual defect that occurred when going up the stairs in the emergency generator room.
+- Fixed a bug in the crane, where the clamp would get stuck after releasing a control rod.
+- Fixed a visual bug at the base of the reactor vessel where there should not have been water.
+- Fixed a bug that caused Geiger counters to spawn infinitely when using the device while the time-acceleration menu was open.
+- Fixed a bug that prevented doors from responding correctly when interacted with during their opening or closing animation.
+- Fixed syncroscope animation jittering when the turbine was far from synchronization speed.
+- Fixed the bug in the fire sprinklers, which did not turn on in certain situations even when there was a fire.
+- Fixed the bug when going up the stairs from the mezzanine on the ground floor of the fuel room.
+- Fixed the bug in the game settings menu, which did not restore the volumes when canceling changes.
+- Fixed an issue where the safety shutters did not restore their open or closed state after loading a saved game.
+- Fixed an issue where Level 1 and Level 2 alarms could sometimes keep sounding even after the alarm condition had been resolved.
+- Fixed an issue with the core coolant inlet and outlet flow meters, which did not correctly display the actual flow or failed to update when the pumps were not operating.
+- Fixed an issue in core temperature calculations above critical levels, which caused sudden drops or oscillations.
+- Added an option that allows players to choose any display resolution, even if they aren't verified in-game.
+- Added shaking effect to the primary circuit circulation pumps when they are operated under critical conditions.
+- Adjusted the sensitivity of the NO RESISTOR BANKS alarm so that it does not sound when there is an increase in demand.
+- Adjusted the design of the game's options menu to unify criteria across options and improve readability.
+- Adjusted the capacity of the pressurizer's vent valve to prevent a sudden drop in internal pressure.
+- Formatted credit amounts to display in currency format.
+
+=== dev_log/threads/patch_notes_v_2_2_25_205_1457134093639618784.html | [01/03/2026 11:10 PM] nucleares ===
+- Fixed the lag or freezing that occurred every few seconds after loading a savegame.
+- Some errors in the English translation were corrected.
+
+Cooperative mode: Fusion 2.0 Implementation [Experimental]
+
+- The "Forgot my password" function was added to the login form.
+
+=== dev_log/threads/patch_notes_v_2_2_25_206_1457183905328136224.html | [01/04/2026 2:28 AM] nucleares ===
+- Fixed an issue where energy generation statistics were not saved correctly when saving progress.
+
+=== dev_log/threads/patch_notes_v_2_2_25_207_1458599121337454694.html | [01/08/2026 12:12 AM] nucleares ===
+- Fixed an issue with the dynamic scaling of bar charts.
+
+- Fixed an issue where tablet buttons would turn off instead of lighting up when hovered with the mouse pointer.
+
+- Fixed a bug when saving game progress, where the savegame description entered by the player was not saved correctly.
+
+- Fixed an issue in the title of the tablet app for managing saved progress, where it always displayed "Load Saved Progress".
+
+- Fixed an issue in the steam generator where it could not be repaired.
+
+- Fixed an issue where AO, when sent to its charger, would shut down and recharge in an incorrect location if it could not reach the charger.
+
+- Optimized numeric panel controls to reduce memory and CPU usage.
+
+Cooperative mode: Fusion 2.0 Implementation [Experimental]
+
+- Fixed an issue where steam generator meters were not displaying correctly on the client side.
+
+- Fixed an issue where the mute alarms button was not being propagated correctly to clients.
+
+- Fixed the condenser meters and several others that were not displaying the correct values.
+
+- Implemented the reading of meter values ​​in information mode (right mouse click).
+
+- It is no longer possible to pause the game during a co-op session.
+
+- Optimized data usage during simulator updates to improve latency and prevent desynchronization.
+
+=== dev_log/threads/patch_notes_v_2_2_25_208_1459000747969745031.html | [01/09/2026 2:48 AM] nucleares ===
+- Fixed a bug in the graduation of the steam generator meters, which appeared at 0 after loading a saved game.
+
+- Fixed the bug of the tablet activating when the player is jumping, which left the device in an inconsistent state.
+
+- Fixed a bug in the operational crane where movement could cause it to exceed guide limits and become stuck.
+
+- Fixed an issue where AO, when sent to its charger, would shut down if it could not reach the charger.
+
+Cooperative mode: Fusion 2.0 Implementation [Experimental]
+
+- Added elevator control support for connected clients (Partially).
+
+- Added visualization of crane movements for connected clients (Partially).
+
+- Improved how the tablet displays the applications available to clients.
+
+Pending Cooperative mode issues:
+
+- Clients can’t operate AO.
+- Clients can’t handle objects.
+- Clients can’t operate the valves manually.
+- Clients aren’t fully animated yet.
+- Not all visual effects are synchronized.
+
+=== dev_log/threads/patch_notes_v_2_2_25_209_1460424696318263460.html | [01/13/2026 1:06 AM] nucleares ===
+The following improvements and fixes were implemented:
+
+- Steam Cloud synchronization for savegames has begun implementation (in progress).
+
+- Removed the ability to create unlimited savegames. The maximum is now 7 slots available in the tablet.
+
+Clarification: Old save files were not deleted; they are still present. However, you will not be able to create new ones if you have more than 7. You can, however, overwrite them. To manage your save files outside of the game, you can access:
+
+C:\Users\USER_NAME\AppData\LocalLow\Aerilian\Nucleares\Savegames
+
+- Adjusted loading and synchronization messages to prevent black screens with no information during game loading.
+
+- Fixed an issue when operating the elevator where, in some situations, the player was taken to the rooftop.
+
+- Fixed an issue with the sprinklers where, after being repaired, they were still shown as pending repair in the maintenance report.
+
+- Fixed an issue with the CCTV camera in the Diesel Generator room.
+
+
+Cooperative mode: Fusion 2.0 Implementation [Experimental]
+
+
+- Fixed an issue inside the elevator when multiple players were present.
+
+- Fixed a UI issue in co-op mode where some player elements were not displayed.
+
+- Fixed an issue with the initial permission assignment for clients joining a room, where they were not receiving the permissions configured by the host.
+
+- Fixed an issue with dial-type controls that were not functioning correctly for connected clients.
+
+- Fixed an issue when synchronizing estimated demand chart data.
+
+- Added synchronization of plant door states when a new client connects.
+
+- Completed the implementation of elevator usage for the host and connected clients.
+
+- Improved synchronization of available power within the plant for connected clients.
+
+=== dev_log/threads/patch_notes_v_2_2_25_211_1470589379872423936.html | [02/10/2026 2:17 AM] nucleares ===
+- Fixed a visual issue where rain was not visible from the Diesel Generator room.
+
+- Fixed an issue with the scale of the Steam Jet Ejector Motive Flow Rate meter.
+
+- Fixed an issue where a popup appeared on screen with no data.
+
+- Fixed an issue saving the "Enable weather consequences" option.
+
+Cooperative mode: Fusion 2.0 Implementation [Experimental]
+
+- A notification icon was added to the main menu to indicate if the user is enabled for the cooperative mode beta.
+
+- Fixed an issue with dial-type controls that were not functioning correctly for connected clients [2].
+
+=== dev_log/threads/patch_notes_v_2_2_25_213_1471690527798853703.html | [02/13/2026 3:12 AM] nucleares ===
+- Fixed an issue that occurred when pressing certain buttons, where the player could become stuck.
+
+- Fixed an issue with AO’s control of the pressurizer.
+
+- Fixed a bug where AO would sometimes take control of the reactor after loading a saved game.
+
+- Fixed a bug where AO would sometimes fail to properly reactivate certain tasks after loading a saved game.
+
+- Improved the player’s responsiveness and animation when interacting with numeric keypads.
+
+=== dev_log/threads/patch_notes_v_2_2_25_214_1489329955241463848.html | [04/02/2026 8:25 PM] nucleares ===
+- Fixed a bug in the core wear calculation when the outer vessel is empty.
+- Fixed a bug that displayed game performance statistics when typing in an input box.
+- Fixed a bug when loading saved progress where the player could sometimes die from fall damage.
+- Fixed a visual glitch in the control room where, in some cases, the outside could not be seen when the door was open.
+- Fixed a visual issue in the smoke effect of the steam turbines.
+- Fixed a visual glitch on the horizon, which generated a visual aberration in the camera.
+- Improved automatic font size adjustment.
+- Added an option to scan for conflicting software, with logging and risk warnings (can be disabled in the game’s options menu).
+- Added support for the Island Fauna DLC.
+- Added support for configuring in-game DLCs.
+- Added Checklist app to the tablet (within the Status app).
+- Added compatibility check with automatic reduction of visual effects for unsupported video cards.
+  (To bypass this check, launch the game with the -nocheckcompatibility parameter.)
+
+Cooperative Mode: Fusion 2.0 Implementation [Experimental]
+
+- Fixed a bug when operating the boron dosing pump.
+- Fixed the host role identifier in the cooperative mode control app.
+- Fixed inconsistent capitalization in the player name field.
+- Removed the host from the cooperative mode control app, as the host cannot be kicked.
+
+=== dev_log/threads/patch_notes_v_2_2_25_215_1493030424765661213.html | [04/13/2026 1:29 AM] nucleares ===
+- Fixed a visual issue in the control rod drive room that sometimes allowed the reactor vessel water to be visible.
+- Fixed a bug that prevents setting the power of the control rods motors to more than 100 watts.
+- Fixed a bug preventing AO from finding repair points when requested to perform a scan.
+- Fixed a bug in AO's startup sequence when remote control mode is activated.
+- Fixed a visual bug in the shadows cast by AO when being operated remotely.
+- Fixed a bug that incorrectly classified an interior zone (at the entrance to the distribution area) as the plant's exterior.
+- Fixed a bug preventing the on-screen message "The internal log is intended for debugging" from being dismissed.
+- Fixed a bug that allowed changing DLC options during gameplay.
+- Fixed a bug that caused AO to fall off the map when remotely controlled.
+- Improved the outdoor ambient lighting matrix to react more realistically to daylight.
+- Improved AO's control system when operated remotely.
+- Reviewed and corrected UI and help text for grammar, typos, and terminology (English localization).
+
+Cooperative Mode: Fusion 2.0 Implementation [Experimental]
+
+- Fixed a bug in the co-op mode control app where the host was not counted as a connected player.
+- Fixed a bug in the co-op lobby where players could join a room even if the host and client were running different game versions.
+- Fixed a bug causing excessive network update rate, leading to client desynchronization.
+- Added a notice displayed upon connecting, informing players of the current state of cooperative mode, its progress, and pending features.
+- Removed the "Host" role from the cooperative mode control app, as it cannot be assigned to a connected player.
+- Synced the tablet Checklist app with connected clients.
+
+=== dev_log/threads/patch_notes_v_2_2_25_217_1513198041681629365.html | [06/07/2026 5:08 PM] nucleares ===
+The following improvements and fixes were implemented:
+
+- Fixed an issue in the metrics app where data for the estimated demand and generated energy charts would sometimes not be displayed.
+
+- Fixed an issue with charts that require dynamic scale adjustment.
+
+- Fixed an issue that prevented the game from being saved when an autosave was pending to start.
+
+- Fixed issues related to loan payments.
+
+- Fixed a visual issue with the exterior lights in the truck arrival area.
+
+- Added the "Condenser Retention Tank Low Volume" alarm.
+
+- Added the "Resistance Bank Overheated" alarm.
+
+- Added a slider to the metrics app to make it easier to navigate through past days.
+
+- Modified the audit system so that there are no plant visits during the first 10 days.
+
+- Improved the code that manages AO,doors, cameras, and the exterior environment.
+
+- Improved English and Spanish localization.
+
+
+Cooperative Mode: Fusion 2.0 Implementation [Experimental]
+
+
+- Modified the connected user counter in the lobby to reduce data consumption.
+
+- Added error details to the room connection process to help support.
+
+=== dev_log/threads/patch_notes_v_2_2_25_218_1525886633545830510.html | [07/12/2026 5:28 PM] nucleares ===
+The following improvements and fixes were implemented:
+
+
+- Fixed a bug in AO that sometimes prevented it from correctly recognizing when it was outdoors.
+
+- Fixed a bug in some tablet listings, where the text in the dropdown menus was visible beyond the margins.
+
+- Fixed a bug in the movement of the trees outside, which were not responding correctly to the wind.
+
+- Fixed a bug where AO’s maintenance repair cost could sometimes be charged again after loading saved progress.
+
+- Fixed a bug when climbing ladders, where the camera would reset and face forward instead of maintaining direction.
+
+- Fixed a visual bug when holding objects, where the avatar's hands sometimes appeared behind the object, or the avatar was incorrectly lit.
+
+- Fixed a visual bug in the rain when viewed from the second floor of the building, where the raindrop effect was not displayed correctly.
+
+- Fixed a visual bug when controlling the operational crane, from where the simulated water of the core was not visible.
+
+- Fixed several bugs when loading saved progress where AO’s plant analysis or maintenance task status could be restored incorrectly.
+
+- Fixed the plant mapping so that AO can correctly find the scan or repair points.
+
+- Fixed inconsistent shadows on some objects and light leaks in some locations.
+
+- Fixed missing colliders on battery racks.
+
+- Added a visual effect to AO's scan and repair action.
+
+- Added valve, cable and pipe identification to the selector of maintenance tasks to be performed.
+
+- Adjusted the sensitivity of the NO RESISTOR BANKS alarm so that it does not sound when there is an increase in demand [2].
+
+- Improved AO pathfinding.
+
+
+Cooperative Mode: Fusion 2.0 Implementation [Experimental]
+
+
+- Fixed several synchronization problems with connected clients.
+
+
+Island Fauna DLC
+
+
+- Added the ability for AO to kill radioactive animals.
+
+=== dev_log/threads/patch_notes_v_2_2_25_219_1529643156516245574.html | [07/23/2026 2:15 AM] nucleares ===
+The following improvements and fixes were implemented:
+
+
+- Fixed a crash related to web server usage.
+
+- Fixed a bug that caused the wrong thumbnail to appear in the tablet’s inventory app.
+
+- Fixed a bug that prevented autosaves from appearing among the available options when loading progress.
+
+- Fixed a bug of not being penalized correctly when power was stopped being supplied to the city without a prior shutdown request.
+
+- Fixed a bug in the audits, which did not consider fires as a hazard to be assessed.
+
+- Fixed a bug in the dynamic power unit indicator of the generated energy meter, which was not activating correctly.
+
+- Fixed a bug in some elements of the maintenance report, which appeared after loading a saved progress (it is not retroactive).
+
+- Added a check and fallback mechanism if the graphics card is not compatible with the game's simulated water engine.
+
+- Added missing descriptions to the tablet’s supply purchasing app.
+
+- Modified the automatic tasks for loading the control rods with the operating crane so that it always chooses the newest one.
+
+- Improved the operation of the crane so that it moves according to the speed of the game.
+
+- Improved the tablet form for discarding spare parts to be easier to use and clearer.
+
+- Improved the explanations for each step of the plant startup tutorial.
+
+- Improved the lighting in the control room and reactor building to generate more realistic lights and shadows.
+
+- Improved the dynamic lighting system to reduce processor consumption and to smooth transitions.
+
+=== dev_log/threads/patch_notes_v_2_2_25_221_1536869257068019883.html | [08/12/2026 12:49 AM] nucleares ===
+- Fixed the bug that reverted the game's configuration file after each update (applies to updates after this version)
+
+- Enabled AO Extra Power Pack DLC.
+
+=== dev_log/threads/patch_notes_v_2_2_25_222_1574955042547437719.html | [11/25/2026 2:20 AM] nightmare.night ===
+For more info look here: https://discord.com/channels/1091525500138176522/1092574040830509128/1574953889365495940
+
+=== dev_log/threads/patch_notes_v_2_2_25_222_1574955042547437719.html | [11/25/2026 2:09 AM] nucleares ===
+The patch notes are too long to fit even in 10 Discord posts! You’ll have to read them in-game.
+
+=== dev_log/threads/patch_notes_v_2_2_26_223_1576256274323083456.html | [11/28/2026 4:19 PM] nucleares ===
+Weather
+
+New weather system: each new game starts with a climate zone and a season. Its effects are on by default: cooling towers and the reactor feel the outdoor temperature, and the sun, sky and vegetation change with the seasons.
+Redesigned weather monitor with the next five days.
+
+Reactor and plant
+
+Iodine and xenon decay with their real half-lives. The cooling tower plume now appears at full power.
+Advanced: core maintenance is possible below 130 °C, and time can be accelerated while the core cools.
+Steam generators: the high pressure alarm sounds at 100 bar. New EVAPORATOR upgrade (2 levels of +10 % steam capacity).
+The pressurizer relief tank can be drained.
+
+Tutorial
+
+No help popups during the tutorial, clearer startup steps, and the city no longer disconnects the plant during it.
+
+Events
+
+Unstable grid: the generator follows the grid frequency, so the challenge is the power.
+
+Fixes
+
+Crash after losing the graphics device, and a possible crash when animals are exposed to radiation.
+Memory growing while Steam is closed.
+Help windows blocking clicks, a hand animation that moved fingers into the mesh, and a left arm stuck on buttons.
+Plant diagram: SteamJet and SMSI lines, and flows per cycle. MSCV capacity label corrected.
+Chemical truck arriving empty, and displays staying blank after a console is turned on again.
+
+Cooperative (experimental)
+
+A client no longer closes when the host leaves.
+Plant state sent in confirmed batches, and manual valves synced.
+Clients see turbines, pumps, weather, AO under remote control and the same equipment damage as the host.
+Giant pumps and leaking pipes display correctly for clients.
+
+=== dev_log/threads/patch_notes_v_2_2_26_224_1578189404445605970.html | [12/04/2026 12:21 AM] nucleares ===
+Reactor and plant
+
+- Advanced: core maintenance is possible below 130 °C (it was 55 °C), and time can be accelerated while the core cools.
+- Unstable grid event: the generator follows the grid frequency, so the challenge is the power, not chasing RPM.
+- Steam generators lose heat to the outside when weather effects are on. Low-volume alarm fixed.
+- Destroyed equipment keeps its look after loading, and switched-off resistor banks cool down.
+- Fixed the core inlet temperature stuck near 0 °C, and turbines showing red after repairs.
+- City demand no longer stays flat at low operator levels, and midnight compliance matches the central screen.
+
+Tutorial and UI
+
+- The practice oil can no longer fall out of the control room. New X button to cancel the tutorial.
+- New game: the climate block starts collapsed. Difficulty selector aligned.
+- Main menu news box repositioned, with no dates.
+- Simplified Chinese: full terminology review.
+
+Progress and Steam
+
+- Save slots raised from 7 to 50.
+- 10 new achievements for special events. Steam statistics now reach Steam correctly, and the days-without-accident streak is tracked.
+- Paid-off loans close properly, and saves with no batteries load again.
+- New Send feedback button in the pause menu, with an optional report attachment.
+
+Events and AO
+
+- Regional blackout: the Communications Center no longer approves connections while the grid is down.
+- AO walks back to its base after maintenance, and its protocol descriptions show the real prices.
+
+Cooperative (experimental)
+
+- Gesture wheel: hold V to pick a social gesture.
+- Clients now see turbines, fuel temperatures, the train, the crane, automatic doors, flashlights, meltdown countdown, the main screen charts and compliance data.
+- Levers pulled by clients (SCRAM, bypass, selectors) reach the host.
+- Fixed: player names and avatars on join, the client freezing when the host leaves, switches flipping for joining clients.
+- Room player limit enforced by the server. Public room list at nucleares.net/salas.
+
+=== dev_log/threads/patch_notes_v_2_2_26_225_1579523704713646090.html | [12/07/2026 4:43 PM] nucleares ===
+Plant and equipment
+
+- Transformers: overloads now have consequences. Above 120% load they lose integrity, and a new Overload Protection upgrade (4 levels) raises that limit.
+
+- Turbines: above 100% torque they wear faster, in proportion to the torque.
+
+- Batteries lose health with charge cycles. Health shows in the info panel and the backpack.
+
+- Steam generators lose heat to the outside every cycle. Their BALANCE displays start at 75 kg/min, and the low-volume alarm is fixed.
+
+- Ejector and vacuum pump fixes. The condenser diagram shows the vacuum pump flow correctly.
+
+- Valves at FAST and FASTEST move in step with the plant, so the pressurizer spray can be set low.
+
+Events
+
+- Unstable grid: generator voltage no longer drops when the grid frequency deviates.
+
+- Seismic and restart test events: demand returns once a breaker closes, and both complete when the grid is back.
+
+Tutorial
+
+- Advanced: the rod step tells you to turn on banks 1 to 3, and the primary pump starts before steam generator pressurization. Warnings appear when pressure or core temperature drift out of range.
+
+- Completed steps wait for ENTER instead of disappearing. Several highlights are corrected.
+
+Maintenance and AO
+
+- Machine info cards show maintenance in days, as pumps do. Turbine generators show their maintenance interval.
+
+- SCRAM REQUIRED help now explains which safety limit was crossed.
+
+- Clients can request manual component analysis from the host.
+
+Interface and accessibility
+
+- New colour-blind mode for status lights and gauges, with shapes added to colours, plus a colour correction slider and gauge backlight brightness.
+
+- Pressure, digital displays and ammeters no longer freeze or overflow. Ammeters switch to kA above 9,999.9 A.
+
+- Windows HDR is disabled, since the game did not support it.
+
+- Main menu news shows only items valid today. Tablet scroll bar and DLC card fixed.
+
+- Send feedback can include an email for a reply.
+
+
+Cooperative
+
+- Crane: clients operate it from the cabin and the tablet, and only one player can sit in the cabin.
+
+- Clients see the tanker truck, access barriers, notifications, the maintenance report, containers, and the core's water and control rod glow.
+
+- Clients hear machine sounds, hatches, levers and fuse boxes near them.
+
+- Other players' avatars reach controls with their arms, and knobs turn for everyone.
+
+- Joining players get active alarms, steady pumps, the elevator position and the right music.
+
+- Fixed: host leaving freezing the client, synchroscope not following the host, compliance rewards, and error sounds playing on the host.
+
+=== dev_log/threads/patch_notes_v_2_2_26_226_1579993405088464947.html | [12/08/2026 11:49 PM] nucleares ===
+- Core inlet temperature. With several loops, the gauge averages the inlets by the water flow through each one. A loop without circulation no longer drags it down: it showed 213 °C with the steam generators at 277 °C.
+- Transformer voltage display. It shows kV again (220 kV at nominal speed) instead of 999.
+- Core wear. The core wears out at half the previous rate, so it can run about two weeks between maintenance stops instead of one. In existing saves, the wear already accumulated is also halved on load.
+- Crane. The trolley can no longer travel back past its starting position, where it sank into the access platform.
+- Drowning. A player who is underwater while on a ladder (for example, climbing down into the core pool) now loses health and can drown. The underwater effects played but no damage was applied until the player let go of the ladder.
+- AO. An Extra Power breakdown that cancels a maintenance analysis or repair no longer leaves the progress bar stuck at 0%.
+- Resistor banks. When loading a game, the spare resistors installed in a bank go back to that bank. Sometimes a bank showed up empty and its resistors were left in the warehouse.
+- Controls. Reaching for a control can no longer leave the player stuck and unable to move. If the hand cannot settle on the control within 3 seconds, the interaction is resolved and the player is released.
+- New avatar. A third character model is available.
+- Avatar in single player. The avatar can now be chosen in Settings from the main menu "Avatar (single player)", with a preview of each one. The choice is saved and used in every single-player game. In cooperative mode the avatar is still chosen when joining a room.
+- Death screen. The camera rises to show the player's full body. The message appears after the first meter of the rise, and the blur waits until the camera stops. ENTER skips the wait.
+- Voices. Pain and death screams use a female voice for female avatars, and there is a fourth pain scream.
+- Game over. The Game Over text stays on screen until the player continues.
+
+Cooperative Mode
+
+- Core floodgates. The upper and lower core floodgates now open and close for clients too. They only moved on the host, so clients saw them closed and could not go through. The floodgate messages on the core screen (opening, no power, submerged) also show for clients, in their own language.
+- Experimental notice. The message warning that cooperative mode is experimental no longer appears when starting a game as host or client.
+- Other players' avatars. An avatar that walks or turns away while reaching for a control now drops the reach at once and follows its player, instead of stretching and deforming.
+- AO maintenance. On the host, AO walks to each machine and takes the task time to repair it, as in single player, instead of finishing every task instantly.
+- Dead players. A client or the host who dies can now respawn at the spawn point instead of being sent back to the main menu. If the core has exploded, the game is over and everyone returns to the main menu as before.
+- Diesel generators. Clients can use the start and stop buttons on the diesel generators again. They did nothing and logged an error.
+- Synchroscope. Clients can operate the breaker OPEN and CLOSE buttons and the RPM and voltage buttons of any turbine. Depending on which turbine was selected for synchronization, the press could be ignored or not reach the client's own panel.
+- Inactive controls. Controls that start turned off, such as the turbine synchroscopes, are now synchronized with clients once they are activated. Before, joining clients could miss their state.
+
+=== dev_log/threads/patch_notes_v_2_2_26_227_1581820960653181069.html | [12/14/2026 12:51 AM] nucleares ===
+Plant and equipment
+
+- Transformers: with none connected, turbine energy goes to the resistor banks, and what the banks can't absorb damages the turbines.
+
+- Transformer wear depends on load: at half load it takes twice as long to need maintenance. Overloads still wear it faster.
+
+- Resistor banks: the Increase absorption upgrade adds 10% capacity per level. A fully upgraded class A bank goes from 90 to 135 MW.
+
+- Repairing pressurizer heaters now charges for their wear.
+
+- Steam generator level light turns red only in the red zones (below 25% or above 75%).
+
+SCRAM and alarms
+
+- The high temperature trip uses the core coolant temperature shown on the core panel.
+
+- Trip conditions must hold for 1 to 2 game minutes before they count. An explosion still triggers SCRAM at once.
+
+Automation, lights and interface
+
+- Automatic doors close after a power loss or a switch from manual to automatic.
+
+- AO's charger no longer drains its backup batteries after a charge.
+
+- Dynamic lights: the room you are in takes priority, so large rooms no longer stay dark on the High preset.
+
+- Vertical Sync is now part of the Frame rate limit list.
+
+- The operator level-up notice also appears with daily awards and event prizes.
+
+- The special events panel shows the day an event ends.
+
+- The saved games app blocks overlapping save, load and delete actions.
+
+- The vacuum pump sound plays again after loading a save.
+
+- The third avatar holds the tablet at eye level.
+
+Cooperative
+
+- Clients can open and close the circulation pump light boxes, and they get electric shocks from resistor banks and transformers like the host.
+
+- Clients see diesel generators start, run and stop, and hear the load bank fans and steam generator drains.
+
+- Control room screens show in each player's language.
+
+- The maintenance report, objectives, logistics and status apps show the host's data.
+
+- Fixed: status readings stopping with more than two players, knobs resetting, roller shutters, and balancer range notices.
+
+- The equipment purchase app is host-only again.
+
+=== dev_log/threads/patch_notes_v_2_2_26_228_1583864445296443522.html | [12/19/2026 4:11 PM] nucleares ===
+Plant and equipment
+
+ Resistor banks cool down when they receive no energy, and a bank repaired after exploding works again.
+
+New GENERATOR OVERLOAD alarm above 110% of rated capacity. The TURBINE OVERLOAD alarm now accounts for turbine power upgrades.
+
+Turbine power upgrades: with all three, the turbine draws more work from the steam, so the generator delivers the extra torque.
+
+Diesel generators: power upgrades add up at every level, and capacity is no longer rounded down. The machine upgrade card shows upgraded values and the next level.
+
+Alarms run on their own bus, so sirens and red lights stop when no power source is left.
+
+Thermal power chart shows the heat delivered to the steam generators, not a fixed 6000 MW.
+
+Reactor Power Board redesigned: core map by bay, control rods, reactivity panel, and neutron absorber values.
+
+Bar charts on the walls are lighter for the scene, with decimals kept.
+
+Maintenance, fuel and events
+
+Each pump has its own maintenance type, and AO's analysis updates the maintenance report.
+
+Fuel status terminal keeps the last 200 messages, and reports every step of load and unload sequences.
+
+Disposing of a fuel block from the tablet works again.
+
+Destroyed control rod fragments can always be reached for disposal.
+
+The generator out of service event only hits generators with a turbine installed.
+
+The city no longer announces high demand while a plant stop is pending.
+
+Backup battery purchases respect the 20 battery limit across all classes.
+
+Tutorial, lessons and AO
+
+Startup tutorial: shorter steps, resumes from a saved game, live step conditions, and no random events during it.
+
+Optional lessons after startup (and from the pause menu): following city demand, and SCRAM with a guided restart.
+
+AO help can be offered from the tablet, and its monitoring pauses while the game is paused.
+
+Interface and menus
+
+Control panel monitors redrawn in a new layout.
+
+Service compliance app opens on the current day.
+
+Apply to all bays shows the right bay after loading.
+
+The tablet teaches how to scroll the home apps, and new DLC apps are highlighted.
+
+Deleting a save removes all its files.
+
+The Steam logo and the cooperative icon open the user account.
+
+Simplified Chinese: missing characters on panels, documents and signs are now shown.
+
+Cooperative
+
+Clients who join receive already acknowledged alarms, silenced.
+
+Turbine smoke and damage match the host exactly.
+
+Spare resistor blocks and items on scaffolds return to their place after a save loads.
+
+Clients see the same fuel messages as the host, in their own language, and the correct criticality on the Reactor Power Board.
+Chat scroll bars scale with resolution. (edited)
+
+=== dev_log/threads/patch_notes_v_2_2_26_229_1584246804160192634.html | [12/20/2026 5:31 PM] nucleares ===
+Maintenance and AO
+
+Maintenance keeps going with fast time while AO heads to the final disposal.
+
+AO's analysis no longer fails with an unplaced diesel generator in the game.
+
+Asking AO to start maintenance while Active Monitoring is on now shows a message, and stopping the analysis works in that mode.
+
+Completing a task for a pump sold in the meantime no longer errors.
+
+Preventive Maintenance DLC
+
+The Wear Trends app shows each component's location and names components in your language.
+
+New "Suspend other tasks to do the round" option, on by default and saved with the game.
+
+DLC settings appear right away in the options menu, without restarting.
+
+Fixes
+
+Saving with a full disk now says so, and your previous save stays intact.
+
+Loading a game: AO patrol stops that no longer exist are skipped. Batteries load correctly with a decimal comma, and battery cycles no longer jump to millions.
+
+Resistor banks: with the Transformer Room BYPASS lever on, the Control Room no longer shows the automatic diversion as active.
+
+The "Do not use Resistor Banks or Emergency Batteries" objective no longer fails as soon as it appears.
+
+Saving in Sandbox works while a chemical truck is on its way.
+
+Animals keep watching for new dangers after losing sight of one.
+
+Several error logs removed, from menus, confirmation dialogs, the tank truck and web API valve commands.
+
+Visuals
+
+The flashlight beam is made of three lights with a warm hot spot and a wider glow.
+
+Cooperative
+
+Account recovery also accepts the account's email address.
+
+Clients see the full aftermath of a core explosion: steam generators destroyed and radiation shields disabled.
+
+A steam generator finished by the host can be sold by clients.
+
+A client who tries to refuel a diesel generator or refill a pump's oil gets a message: only the host can do it.
+
+A player who dies while another joins appears lying on the ground.
+
+Fixed several errors when hosting or joining, including the balance gauges and valve panel.
+
+=== dev_log/threads/path_notes_v_0_2_07_48_1102324261407965320.html | [04/30/2023 10:03 PM] nucleares ===
+The following improvements have been made:
+
+- New system of external audits.
+
+- Added to the game settings menu the option to enable continuous refresh of the values shown in the meter help tooltips (It may affect game performance).
+
+More information at https://nuclearesgame.blogspot.com/2023/04/external-audits.html
+
+The following fixes have been made:
+
+- Fixed the irreversible emergency stop error when loading a progress previous to the version V 0.2.06.046.
+
+- Fixed service level achievement reward per hour as it was not adjusting to player level.
+
+- Fixed bug with camera rotating up at random times.
+
+This update is compatible with all previous savegames. If you're having trouble loading a saved progress, please let me know!
+[EMBED] External auditsNew external audit system
+[ATTS] ["../media/embed-thumbnails/239_External_audits.png"]
+
+=== dev_log/threads/v_2_2_25_216_1504265568964968619.html | [05/14/2026 1:34 AM] nucleares ===
+- Fixed an issue with the door detection system that did not work correctly if the player or AO entered the detection zone while the door was closing.
+- Added a missing collider to the upper access area of ​​the reactor fuel storage area.
+- Added a detector for previous crashes to assist support.
+- Improved AO’s ability to find alternative paths when the original path is blocked.
+- Improved AO’s idle floating effect so it no longer appears static while waiting.
+- Improved the process that synchronizes the external water shader with lighting.
+- Improved the animation of on-screen notifications.
+
+Cooperative Mode: Fusion 2.0 Implementation [Experimental]
+
+- Improved the process for connecting to the lobby and retrieving the list of available rooms.
+- Added Syncroscope synchronization with connected clients.
+- Disabled access to the communications app for clients, as they cannot send messages.
+- Fixed an issue with AO offset on connected clients.
+- Fixed an issue with status panels where they did not display the correct color on connected clients.
+- Fixed a bug in the preventive maintenance scan, which was not propagating correctly to connected clients.
+
