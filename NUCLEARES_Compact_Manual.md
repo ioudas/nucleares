@@ -1,7 +1,6 @@
 # NUCLEARES — Nuclear Power Engineering Guide & Operator's Manual
 
-> **Verified for Game Version:** V 2.2.26.229 *(covering V 2.2.25.222 overhaul + patches 223–229)*  
-> **Companion Document:** Official PDF mistakes, outdated sections, and Spanish-to-English translation quirks have been moved to [NUCLEARES_Manual_Errata.md](NUCLEARES_Manual_Errata.md).  
+> **Game Version:** V 2.2.26.229  
 >
 > **Why this manual exists:** A nuclear power plant is ultimately an extraordinarily elegant steam engine—splitting heavy atoms to boil water, spinning copper magnets in a magnetic field, and turning the exhaust back into water so the cycle repeats safely for years. Every chapter below starts with **the real nuclear, thermal, or electrical physics** behind a system, then maps those principles directly onto the **exact *Nucleares* control panels, piping diagrams, and gameplay traps**, and finishes with an expanded **Real-World Comparison** showing where *Nucleares* mirrors actual Pressurized Water Reactors (PWRs) and where it takes creative liberties for gameplay.
 
@@ -20,6 +19,7 @@
 10. [Radiochemistry: Xenon-135 Poisoning, Boric Acid Shim & Truck Logistics](#10-radiochemistry-xenon-135-poisoning-boric-acid-shim--truck-logistics)
 11. [Auxiliary Power, Weather, City Compliance, Audits & Meltdown Response](#11-auxiliary-power-weather-city-compliance-audits--meltdown-response)
 12. [Operator Playbook: Complete Checklists & Emergency Diagnostics](#12-operator-playbook-complete-checklists--emergency-diagnostics)
+13. [Visiting the Core: Walking Inside the Reactor Vessel](#13-visiting-the-core-walking-inside-the-reactor-vessel)
 
 ---
 
@@ -38,7 +38,7 @@ What makes nuclear power unique—and why it demands every panel in your control
 *Inside the Nucleares Control Room during live operation (293.7 MW): Weather Monitor (top left), Overhead Alarm Annunciator Panels (top center), Overhead 9-bay Reactor Power Board (top right), Reactor Core & Coolant System desks (bottom center), and Main Status / Service Compliance screen (bottom right).*
 
 ### Difficulty Levels & Simulation Depth
-Difficulty is selected when creating a new game and saved per slot (up to **50 save slots** since V 2.2.26.224). **Tutorial** follows **Easy** rules except demand is −50%, repairs cost −50%, frozen time is free, chemistry is disabled, the city won't disconnect you, and external power has no scheduled outages.
+Difficulty is selected when creating a new game and saved per slot (up to **50 save slots**). **Tutorial** follows **Easy** rules except demand is −50%, repairs cost −50%, frozen time is free, chemistry is disabled, the city won't disconnect you, and external power has no scheduled outages.
 
 | System / Rule | Easy | Normal | Advanced *(Most Realistic)* |
 | :--- | :--- | :--- | :--- |
@@ -68,7 +68,7 @@ Difficulty is selected when creating a new game and saved per slot (up to **50 s
 - **Operator Tablet (`TAB`):** Access **AO (Operational Assistant)**, Maintenance Reports, Plant Situation Analysis, Startup **Checklist** (inside Status app), Marketplace, Bank, Crane remote/auto controls, and City Communications.
 - **Panel Activation Levers:** Grey/green-lit breaker levers tucked along the front desk edge energize each panel and its sensors. If a section's gauges are dark, flip its desk lever first—then verify power in the remote room housing that sensor.
 - **Live Plant Diagram Monitor & CCTV:** A dedicated monitor displays 6 live mimic diagrams (*Primary circuit, Pressurizer, Secondary circuit, Cooling, Chemical system, Steam jet ejector*), while the desk CCTV console displays up to 4 split-screen security feeds across the plant.
-- **Accessibility (V 2.2.26.225+):** Settings include a **Color-Blind Mode** (adding distinct shapes to status lights/gauges) and gauge backlight brightness control.
+- **Accessibility:** Settings include a **Color-Blind Mode** (adding distinct shapes to status lights/gauges) and gauge backlight brightness control.
 
 ---
 
@@ -82,7 +82,7 @@ Why doesn't a PWR simply boil water inside the reactor vessel and pipe that stea
 3. **Tertiary Cooling Loop (Loop 3 — Blue: `D1 Pump`):** Open evaporative heat-rejection loop. Cold water from the **Cooling Tower** basin flows through tubes inside the Condenser, absorbing the latent heat of condensation from the exhaust steam and carrying that waste heat up into the cooling towers to evaporate into the sky as a clean white water-vapor plume.
 
 ![Complete Nucleares Piping and Plumbing Diagram](full_diagram.png)
-*Complete community-verified piping and plumbing architecture of the Nucleares plant (credit: KerBallOne). Trace every pipe from the unlimited External Water Source (bottom right) through the Tunnel, Chemical & Loading rooms (bottom left), Containment Room L0 (top left), Turbine Hall L3 (top right), and Condenser Room L0 (center right).*
+*Complete piping and plumbing schematic of the Nucleares plant (diagram: KerBallOne). Trace every pipe from the unlimited External Water Source (bottom right) through the Tunnel, Chemical & Loading rooms (bottom left), Containment Room L0 (top left), Turbine Hall L3 (top right), and Condenser Room L0 (center right).*
 
 ### Reading the Control Room Loop Overview & Main Valve Panel
 
@@ -142,23 +142,23 @@ Inside the thick steel **Reactor Pressure Vessel (RPV)** sit uranium dioxide ($\
 *Close-up during live operation (`185 bar`, `350 °C`): Notice Reactivity centered on `CONSTANT`, healthy `CONTROL ROD TEMPERATURE`, high `EFFICIENCY FACTOR`, and live strip-chart histories for Xenon-135 and Iodine-135.*
 
 ![Overhead Reactor Power Board](manual_images/panel_reactor_power_board.jpg)
-*Overhead **Reactor Power Board** mounted above the Main Status Screen: 9-bay spatial core display showing live per-bay **Reactivity** (red), **Absorption** (green), **Xenon-135** (blue), **Iodine-135** (yellow), and **Boron** (cyan). (Redesigned in V 2.2.26.228 with bay-by-bay power bars, control rod states, and absorber values.)*
+*Overhead **Reactor Power Board** mounted above the Main Status Screen: 9-bay spatial core display showing live bay power (orange) and control rod absorption (green), overall **Reactivity** (`+0.01 STABLE`), **Neutron Absorbers** (`XENON-135`, `IODINE-135`, and `BORON` in PPM), and per-bay `FUEL`, `POWER`, and `RODS` bars.*
 
 #### Reading Every Core Instrument & Switch
 - **Primary Core Telemetry:**
   - `VESSEL PRESSURE`: 0–320 bar (**target green band ~160 bar**; can settle up to ~192 bar during hot operation).
   - `INTERNAL TEMPERATURE`: 0–700 °C (**green band ~350 °C**; measures primary coolant temperature around the core—if vessel water volume is too low, readings become unreliable or drop to `0 °C`!).
-  - `INLET` / `OUTLET [L/M]`: Primary flow entering and leaving the core. Since V 2.2.26.226, `CORE INLET` averages active loops weighted by flow (idle loops no longer drag it down).
-  - `INTEGRITY`: Independent wear/damage meters for `CORE` and `CONTROL RODS`. *(Core wear rate was halved in V 2.2.26.226—typically ~2 game weeks between core maintenance stops.)*
+  - `INLET` / `OUTLET [L/M]`: Primary flow entering and leaving the core. `CORE INLET` averages active loops weighted by flow (idle loops do not drag down the reading).
+  - `INTEGRITY`: Independent wear/damage meters for `CORE` and `CONTROL RODS` *(typically ~2 game weeks between core maintenance stops)*.
   - `REACTIVITY`: Trend gauge (`COOL` ← `CONSTANT` → `HEAT`)—your primary piloting instrument!
   - `CONTROL ROD TEMPERATURE` (`0–795 °C`) & **`EFFICIENCY FACTOR` (`0–100`)**: `Efficiency Factor` measures how effectively your control rods still absorb neutrons. **CRITICAL TRAP:** As control rods degrade/wear, `Efficiency Factor` drops. If `Efficiency Factor` falls **below ~95** with fresh fuel loaded, **even `100.0%` fully inserted rods behave like partially withdrawn rods**, and the core can stay reactive! Replace worn rods before `Efficiency Factor` drops into the low 90s.
 - **Core Status Lights & Safety Logic:**
-  - Upper annunciator cluster: `DANGER`, `CRITICAL MASS` (self-sustaining chain reaction achieved), `CORE REACTIVE` (active fission), `STEAM LEVEL` (yellow = steam voids forming in primary core, red = critical voiding!), `MAINTENANCE`, `VENT VALVE` (flashes red/yellow while open).
-  - `OPERATIVE LEVEL` (`LOW` / `NORMAL` / `EXCESS`): Indicates nominal operating band *(note: after the V 2.2.25.222 steam rebalancing, you can safely deliver low-demand power at cooler ~250–300 °C core temps even if `LOW` illuminates)*.
+  - Desk status-light cluster (left of `ALL SET`): `DANGER`, `CRITICAL MASS` (self-sustaining chain reaction achieved), `CORE REACTIVE` (active fission), **`STEAM LEVEL`** (primary-circuit vapor indicator: yellow = steam voids detected, red = critical voiding!), `MAINTENANCE`, and **`VENT VALVE`** (illuminates while `VENT CORE VALVE 01` is open). The **overhead Reactor Core annunciator board** above the console mirrors these with dedicated **`STEAM DETECTED`**, **`HIGH STEAM LEVEL`**, and **`SATURATION MARGIN LOW`** alarm tiles.
+  - `OPERATIVE LEVEL` (`LOW` / `NORMAL` / `EXCESS`): Indicates nominal operating band *(you can safely deliver low-demand power at cooler ~250–300 °C core temperatures even if `LOW` illuminates)*.
   - `ALL SET`: Confirms startup prerequisites are met.
   - **`SCRAM`** vs. **`STOP REACTION / EMERGENCY STOP`**:
-    - `SCRAM` immediately inserts all unlocked rods regardless of bank selection or power (also available via physical **manual SCRAM levers** mounted directly on each bank's drive motor inside containment, added V 2.2.25.201).
-    - `EMERGENCY STOP` scrams the core **and** broadcasts an official emergency shutdown notice to the city (never refused, but triggers an NAEC audit on Normal/Advanced). Note: since V 2.2.26.227, automatic trip conditions must persist **1–2 game minutes** before triggering (explosions trip immediately).
+    - `SCRAM` immediately inserts all unlocked rods regardless of bank selection or power (also available via physical **manual SCRAM levers** mounted directly on each bank's drive motor inside containment).
+    - `EMERGENCY STOP` scrams the core **and** broadcasts an official emergency shutdown notice to the city (never refused, but triggers an NAEC audit on Normal/Advanced). Automatic trip conditions must persist **1–2 game minutes** before triggering (explosions trip immediately).
   - **`RESET LOGIC` & `SECURE CORE`:** Press `RESET LOGIC` to clear latched trip/emergency-stop interlocks once conditions return to safe margins. `SECURE CORE` illuminates green when the core is safely shut down and cooled (required for time acceleration/fast-forward; on *Advanced*, core maintenance is unlocked below **130 °C** and time skip is permitted while cooling).
 - **Control Rod Banks (9 Banks × 8 Rods = 72 Rods Max):**
   - Bank positions mirror the 9 fuel bays (`BANK 1` center, `BANK 2–9` perimeter). `100` = fully inserted (minimum power); `000` = fully withdrawn (maximum power).
@@ -211,10 +211,10 @@ As a reactor operates, fissile $^{235}\text{U}$ is consumed and neutron-absorbin
   - **Fuel Classes:** Higher-tier **Class B** fuel offers great longevity and balanced power; **Class C** fuel burns hotter *and* depletes noticeably faster—most experienced operators stick with Class B unless chasing extreme late-game demand peaks.
   - **Burnup Behavior in *Nucleares*:** Lowering a fresh fuel block into the Decomposition Zone breaks its seal, initiating burnup (roughly 1 unit per game minute, lasting ~3–4 game weeks per cell, with only ~1% sensitivity to higher operating temperature). Keep track of remaining usable core energy using the **`THERMAL FACTOR`** gauge!
 - **Performance Gauges & Graphs:**
-  - `THERMAL POWER / ELECTRIC POWER`: Live comparison chart. Since V 2.2.26.228, the thermal curve reflects **actual heat transferred to the Steam Generators** (replacing the old fixed 6,000 MW scale).
+  - `THERMAL POWER / ELECTRIC POWER`: Live comparison chart—the thermal curve reflects **actual heat transferred to the Steam Generators**.
   - **`THERMAL FACTOR`**: Your most practical fuel-life gauge—represents the total remaining equivalent fuel capacity across loaded bays and directly governs maximum achievable steam output at normal core temperatures.
   - `THERMAL EFFICIENCY`: Displays electric-to-thermal ratio (informational; rises naturally at higher load—real PWRs achieve ~32%–34% net thermal efficiency).
-  - *(Note: The dark screen on the far left of the Fuel panel serves as a fuel status / unused telemetry bay; the fuel status terminal logs the last 200 load/unload sequence messages as of V 2.2.26.228.)*
+  - *(Note: The dark screen on the far left of the Fuel panel is the fuel status terminal, logging the last 200 load/unload sequence messages.)*
 - **Safety Interlocks & Switches:**
   - **Hatch Opening Prerequisites (`SAFE TO OPEN` illuminated):** (1) **Core Outer Vessel (Core Pool)** drained to **≤50%** (so water cannot flood the open bay!), (2) piston raised (`RAISE PISTON / UNLOAD FUEL` → `SAFE` lit), and (3) fuel block cooled to **≤60 °C** (for spent fuel >30% fill with broken seal, must also be in `SHUTDOWN` mode).
   - **`THERMAL CONTROL` (`ON` / `OFF`, yellow-black hazard switch):** Enforces the 60 °C thermal safety lock. Flipping it `OFF` overrides the temperature interlock so you can lift a hot fuel cell in an emergency—**dangerous!** Raising an overheated cell risks blowing out bay isolation caps and triggering hazard alarms.
@@ -228,7 +228,7 @@ As a reactor operates, fissile $^{235}\text{U}$ is consumed and neutron-absorbin
 - **Never Open a Hatch Before Draining the Core Pool:** The Core Pool (150 kL) surrounds the upper reactor vessel as a biological radiation shield. Drain it to ≤50% using `CORE POOL PUMP → REMOVE` until `SAFE TO OPEN` glows, then refill it to 100% before going critical again!
 - **Check `FUEL PROTOCOL` Right on the Desk:** All 9 steps of safe loading/unloading are printed on the yellow card next to `THERMAL CONTROL` (also summarized in Section 12D).
 - **Overheated Fuel Deforms:** Letting fuel severely overheat can physically deform the block so the piston cannot retract it until you shut down and run maintenance.
-- **Automated Crane Tasks Beat Manual Crane:** Use the Tablet **Operational Tasks / Crane** app to insert/remove fuel blocks and load spent fuel into disposal casks (remember to open the spent fuel cask first!). As of V 2.2.25.219, automated control-rod loading automatically selects the newest rods in storage.
+- **Automated Crane Tasks Beat Manual Crane:** Use the Tablet **Operational Tasks / Crane** app to insert/remove fuel blocks and load spent fuel into disposal casks (remember to open the spent fuel cask first!). Automated control-rod loading automatically selects the newest rods in storage.
 
 > ### Real-World Comparison: Refueling a Real PWR
 > ![PWR Nuclear Fuel Assembly](manual_images/fuel_assembly.jpg)
@@ -267,16 +267,16 @@ The difference $T_\text{sat}(P) - T_\text{water}$ is your **Subcooling Margin**.
 
 #### Panel Instruments & Controls
 - **`FILL LEVEL` (`0–120%`):** Target **~50%–60%** (green center band).
-  - **Too Low (`DRY HEATERS`):** Exposing energized heaters damages them quickly (and repairing heaters now costs wear charges as of V 2.2.26.227; below 1% integrity they fail).
+  - **Too Low (`DRY HEATERS`):** Exposing energized heaters damages them quickly (repairing heaters incurs wear costs; below 1% integrity they fail).
   - **Too High ("Going Solid" at 100%):** Eliminates the steam cushion—even minor temperature bumps cause violent pressure spikes!
 - **`PRESSURE` (`0–320 bar`):** Target **~160 bar** (`NOMINAL PRESSURE` lit).
 - **`WATER TEMPERATURE` vs. `SATURATION TEMPERATURE`:** Directly compares your primary coolant temperature against the live boiling point at current pressure, paired with a color-coded subcooling margin bar. An alarm sounds immediately if `WATER TEMP` crosses `SATURATION TEMP`.
 - **Live Pressurizer Schematic & Relief Tank Gauges:** Traces `Loop C - hot leg` (surge line), `Loop C - cold leg` (`Pump C1` → `Spray`), `Pressurizer`, `Relief` valve → **`Relief tank (%)`** → `Vent` valve, plus `HEATING POWER (%)` and **`RELIEF TANK PRESSURE` (`0–120 bar`)**.
-  - **Draining the Relief Tank (V 2.2.26.223+):** If emergency venting fills or pressurizes the Relief Tank, walk to the physical **Pressure Relief Tank** inside Containment Room L0 (see `diagram_primary_core.png` in Section 6) and open its **manual drain/vent valve**!
+  - **Draining the Relief Tank:** If emergency venting fills or pressurizes the Relief Tank, walk to the physical **Pressure Relief Tank** inside Containment Room L0 (see `diagram_primary_core.png` in Section 6) and open its **manual drain/vent valve**!
 - **Heater & Valve Controls:**
   - `HEATERS` (`ON`/`OFF`) + `HEATING POWER` (`LOW` / `MEDIUM` / `HIGH`).
   - `PZR THERMOSTAT` (`ON`/`OFF` + `ACTIVE THERMOSTAT`): Cuts heaters automatically above 101% of operating temperature. **Monitors temperature ONLY—NOT pressure or fill level!**
-  - `PZR COOLING VALVE` *(Spray Valve, `OPEN`/`OFF`/`CLOSE`)*: Your first tool for trimming high pressure gently without wasting primary water (always return switch to `OFF` once positioned; valves now scale cleanly with `FAST`/`FASTEST` time compression since V 2.2.26.225).
+  - `PZR COOLING VALVE` *(Spray Valve, `OPEN`/`OFF`/`CLOSE`)*: Your first tool for trimming high pressure gently without wasting primary water (always return switch to `OFF` once positioned; valve speeds scale with `FAST`/`FASTEST` time compression).
   - `PZR VENT VALVE` *(Relief Valve, `OPEN`/`OFF`/`CLOSE`)*: Rapid pressure dump into the Relief Tank for emergencies (return to `OFF` immediately when done!).
 
 ### Operator Intuition & Common Pitfalls
@@ -317,7 +317,7 @@ Alongside main circulation, every PWR requires a **Charging & Volume Control Sys
 #### 1. Primary Circulation Pumps (`PUMP 1 / 2 / 3` — Continuous Duty)
 - **Key Gauges (Mind the Multipliers!):**
   - `CORE INLET` (`0–550 °C`): Flow-weighted temperature of coolant returning from active Steam Generators.
-  - `MODERATION LEVEL` (`0–100%`): Effective neutron moderation in the core. Drops sharply if core water level falls or begins boiling (reworked in V 2.2.25.204 for realistic moderation drop at low water levels).
+  - `MODERATION LEVEL` (`0–100%`): Effective neutron moderation in the core. Drops sharply if core water level falls or begins boiling.
   - `CORE VESSEL`: Scale reads `0–2500 × 100` = **250,000 L (250 kL)**.
   - `OVERALL`: Total primary circuit fill percentage (`0–100%`, green ≥80%).
 - **Controls & Maintenance:** Master `PRIMARY PUMP SPEED` (`ORDERED` / `CURRENT`, `SLOW`/`MEDIUM`/`FAST`, `START`/`STOP` `01–03`) plus individual `01/02/03` speed dials.
@@ -347,10 +347,10 @@ Follow the exact **3-stage water chain** on the `Charging system` screen:
 ### Operator Intuition & Common Pitfalls
 - **Pre-Stage Your Tanks Before Emergencies:** Always keep the `EXTERNAL RESERVOIR` (500 kL) and `INTERNAL TANK` (150 kL) topped off! Discovering that `M03` is shut while your primary loop is losing coolant wastes precious minutes sprinting into containment.
 - **Give `R00`/`R01` a Head Start When Cold-Filling:** If filling an empty plant from scratch, fill the storage tank *before* starting the Core Pool Pump or Primary Charging Pump so you don't run downstream charging pumps dry.
-- **Don't Swim in the Core Pool:** Since V 2.2.26.226, climbing down ladders underwater into the Core Pool properly causes drowning damage!
+- **Don't Swim in the Core Pool:** Climbing down ladders underwater into a flooded Core Pool causes drowning damage!
 
 > ### Real-World Comparison: Reactor Coolant Pumps & CVCS
-> - **Constant-Speed Giant RCPs:** Real PWR Reactor Coolant Pumps are colossal vertical centrifugal pumps (each drawing **5–7 MW of electricity** and moving ~300,000–400,000 L/min!) that run at **fixed full speed** whenever the plant operates. Real operators never throttle RCP speed to adjust reactor power—the primary loop carries full mass flow constantly, and faster flow strictly *improves* turbulent convective heat transfer and safety margins (see [NUCLEARES_Manual_Errata.md](NUCLEARES_Manual_Errata.md) regarding the PDF's "residence time" myth).
+> - **Constant-Speed Giant RCPs:** Real PWR Reactor Coolant Pumps are colossal vertical centrifugal pumps (each drawing **5–7 MW of electricity** and moving ~300,000–400,000 L/min!) that run at **fixed full speed** whenever the plant operates. Real operators never throttle RCP speed to adjust reactor power—the primary loop carries full mass flow constantly, and faster flow strictly *improves* turbulent convective heat transfer and safety margins.
 > - **Emergency Core Cooling (ECCS):** Real PWRs back up their normal charging pumps with dedicated high-pressure safety injection (HPSI) pumps, passive nitrogen-pressurized accumulators, and giant Refueling Water Storage Tanks (RWSTs holding >1,500,000 L of borated water) that automatically flood the core within seconds of a pipe break.
 
 
@@ -359,7 +359,7 @@ Follow the exact **3-stage water chain** on the `Charging system` screen:
 ## 7. Steam Generators, Secondary Mass Balance & Drain System
 
 ### The Physics: Phase Change, Latent Heat & The Mass-Energy Balance
-The **Steam Generator** (called *Evaporator* in older menus) is the heat bridge between the radioactive primary loop and the clean steam-power loop. Inside its towering steel shell sit thousands of thin, inverted **U-tubes**:
+The **Steam Generator** (also labeled *Evaporator* in some menus) is the heat bridge between the radioactive primary loop and the clean steam-power loop. Inside its towering steel shell sit thousands of thin, inverted **U-tubes**:
 - **Inside the tubes:** Pressurized **160 bar** liquid primary water enters at ~330–350 °C (`IN`), gives up heat through the tube walls, and exits cooler (`OUT`) back toward the reactor core.
 - **Outside the tubes:** Lower-pressure (**~60 bar**) secondary water submerges the U-tube bundle. Because water boils at **~276 °C at 60 bar**, the incoming primary heat vigorously boils the secondary water into high-pressure dry steam (**latent heat of vaporization**), which rises through moisture separators at the top and rushes down the steam line to the turbines.
 
@@ -372,7 +372,7 @@ Keeping a Steam Generator happy comes down to **two simultaneous conservation la
    - If `STEAM OUTLET` > `EVAPORATION RATE` → Steam drains faster than it boils → **SG pressure falls**.
 
 ![Steam Generator and Condenser Mass-Energy Balance Cheat Sheet](Nucleares_Balance.jpg)
-*The community-essential Steam Generator & Condenser Balance diagram: trace how `Return Flow`, `Evaporation Rate`, and `Steam Outlet` govern SG Coolant Volume & Pressure on the left, while `Extraction Flow`, `Evaporation`, and `Condensate Flow Rate` govern Condenser Fill Level on the right.*
+*Steam Generator & Condenser Balance diagram: trace how `Return Flow`, `Evaporation Rate`, and `Steam Outlet` govern SG Coolant Volume & Pressure on the left, while `Extraction Flow`, `Evaporation`, and `Condensate Flow Rate` govern Condenser Fill Level on the right.*
 
 ### Control Room Panels: Steam Generator & Drain System
 
@@ -382,21 +382,22 @@ Keeping a Steam Generator happy comes down to **two simultaneous conservation la
 ![Drain System & Vents Panel](manual_images/panel_drain_system.jpg)
 *Control Room — Drain System & Vents panel: Emergency `VENT CORE VALVE 01`, `TURBINE A/B/C VENTS`, Steam Generator Drain Valves (`DV01–DV03`), and `CONDENSER DRAIN VALVE`.*
 
-#### Reading the Steam Generator Controls (V 2.2.25.222–2.2.26.229)
+#### Reading the Steam Generator Controls
 - **Per-Generator Instruments (`01` = SG A, `02` = SG B, `03` = SG C):**
   - `TEMPERATURE`: Main SG temperature (`0–800 °C`, green ~240–520 °C), flanked by primary hot-leg **`IN`** and cold-leg **`OUT`** sub-gauges. A healthy `IN → OUT` temperature drop confirms vigorous heat transfer; if `IN ≈ OUT`, either the SG boiled dry or steam isn't leaving!
-  - `PRESSURE`: `0–120 bar` (green ~35–85 bar, target **~60 bar**). Since V 2.2.26.223, the **High-Pressure Alarm sounds at 100 bar**. **CRITICAL:** Steam Generators in *Nucleares* have **NO automatic safety relief valves**—if you don't open `MSCV`, `TURBINE BYPASS`, or `PRESSURE RELIEF VENTS`, overpressure will rupture vessel integrity!
-  - `COOLANT VOLUME`: Scale reads `0–600 × 100` = **60,000 L (60 kL)** (green ~18–42 kL, center 30 kL). As of V 2.2.26.227, the level status light turns red strictly in true red zones (**<25%** or **>75%**).
-  - **`BALANCE` (3-Column Bar Graph):** Default scale starts at **75 kg/min** (V 2.2.26.225), with **`+`/`-` buttons** at the top to adjust vertical zoom manually.
+  - `PRESSURE`: `0–120 bar` (green ~35–85 bar, target **~60 bar**). The **High-Pressure Alarm sounds at 100 bar**. **CRITICAL:** Steam Generators in *Nucleares* have **NO automatic safety relief valves**—if you don't open `MSCV`, `TURBINE BYPASS`, or `PRESSURE RELIEF VENTS`, overpressure will rupture vessel integrity!
+  - `COOLANT VOLUME`: Scale reads `0–600 × 100` = **60,000 L (60 kL)** (green ~18–42 kL, center 30 kL). The level status light turns red strictly in the red zones (**<25%** or **>75%**).
+  - **`BALANCE` (3-Column Bar Graph):** Default scale starts at **75 kg/min**, with **`+`/`-` buttons** at the top to adjust vertical zoom manually.
   - **`STEAM OUT` & `MAIN STEAM CONTROL VALVES` (MSCV, `01–03` + `LINK`):**
-    - Following the V 2.2.25.222 steam line resizing, base steam pipe capacity is **`50 kg/min` at 100% MSCV** (with **nominal flow reached around ~66% open**). Installing both levels of the **EVAPORATOR** upgrade (+10% each, added V 2.2.26.223) raises capacity up to **~60 kg/min**.
+    - Base steam pipe capacity is **`50 kg/min` at 100% MSCV** (**nominal flow around ~66% open**). Installing both levels of the **EVAPORATOR** upgrade (+10% each) raises capacity up to **~60 kg/min**.
     - Remember: `MSCV` throttles steam into the **Turbine**, while **`TURBINE BYPASS`** (on the Generation panel) routes steam around the turbine straight to the Condenser.
   - **`SECONDARY PUMP SPEED`:** Controls Secondary Circulation Pumps (`A2/B2/C2`, linear flow vs. % speed; consume oil while running) returning **liquid condensate from the Condenser back into each Steam Generator**.
   - **`PRESSURE RELIEF VENTS` (`01/02/03`):** Manual emergency steam release switches directly to atmosphere.
 - **Drain System & Vents Panel (`DV01–DV03` & `CONDENSER DRAIN`):**
   - `STEAM GENERATOR 1/2/3 DRAIN VALVE` (`DV01/DV02/DV03`): Drains **liquid water** out of a flooded or liquid-locked SG into the front-of-building *Steam Generator Evaporator Pool*.
   - `CONDENSER DRAIN VALVE`: Drains excess liquid water from an overfilled Condenser.
-  - `VENT CORE VALVE 01` (Red) & `TURBINE A/B/C VENT`: Emergency primary/turbine steam vents. *(Keep all drains & vents at `000%` and switches returned to `OFF` during normal ops!)*
+  - **`VENT CORE VALVE 01` (Red):** Emergency **primary steam/vapor vent** (shown as `Vent %` atop the Core on the Primary Circuit mimic, lighting `VENT VALVE` on the Reactor Core desk when open). Vents steam and steam overpressure out of the core during primary-boiling or meltdown emergencies (when **`STEAM LEVEL`** on the Reactor Core desk and **`STEAM DETECTED` / `HIGH STEAM LEVEL`** on the overhead annunciator board light up). It does **not** drain liquid water from the Core Vessel—use **`RCV`** on the **Loop Overview panel** for draining coolant. During normal subcooled operation, opening it has no effect.
+  - **`TURBINE A/B/C VENT`:** Emergency turbine steam vents (capable of stopping a turbine when opened fully). *(Keep all drains & vents at `000%` and switches returned to `OFF` during normal ops!)*
 
 ### Operator Intuition & Common Pitfalls
 - **Read `BALANCE` in One Second:**
@@ -404,7 +405,7 @@ Keeping a Steam Generator happy comes down to **two simultaneous conservation la
   - `EVAPORATION RATE` > `STEAM OUTLET` → SG pressure climbing → open `MSCV` / `BYPASS` slightly or lower core power/primary flow.
   - `STEAM OUTLET` > `EVAPORATION RATE` → SG pressure falling → close `MSCV` slightly or raise core power/primary flow.
 - **The Liquid-Locked Overpressure Trap:** If SG pressure climbs so high that water's boiling point ($T_\text{sat}$) exceeds the SG water temperature, **boiling stops completely** (just like inside the primary loop!). Because `MSCV` and `TURBINE BYPASS` pass **steam only**—not liquid water—opening them won't relieve a liquid-locked SG! Rescue it by briefly opening **`DV01/DV02/DV03` (Steam Generator Drain Valve)** on the Drain System panel while reducing primary heat.
-- **Ambient Weather Heat Loss (V 2.2.26.224+):** When weather effects are enabled, Steam Generators continuously lose a small amount of heat to outdoor air—expect slightly more condensation inside the SG during frigid winter weather!
+- **Ambient Weather Heat Loss:** When weather effects are enabled, Steam Generators continuously lose a small amount of heat to outdoor air—expect slightly more condensation inside the SG during frigid winter weather!
 
 > ### Real-World Comparison: Giant Vertical U-Tube Steam Generators
 > ![PWR Steam Generator U-Tube Bundle](manual_images/steam_generator.jpg)
@@ -441,7 +442,7 @@ Using the **Venturi effect**, a small stream of high-pressure **motive steam** a
 - **Condenser Core Gauges:**
   - `FILL LEVEL`: `0–3600 × 100` = **360,000 L (360 kL)**. Watch the 3-bar **Condenser Balance** chart right beside it: match **`EXTRACTION FLOW`** (left — water pumped out by Secondary Pumps) to **`CONDENSATE FLOW RATE`** (right — steam condensing into liquid), keeping `EVAPORATION` (center) at **0**!
   - `TEMP` (`0–100 °C`), `PRESSURE` (`0–1.0 bar`, **target ≤0.1 bar**), and `VACUUM` (`0–100%`, **target high green ≥90%**).
-  - **`COOLING PUMP SPEED` (`D1 Pump`):** Pumps cold water from the Cooling Tower basin through the Condenser's cooling tubes. Too low → condenser heats up, pressure climbs, condensation stalls; too high → wastes auxiliary power and overcools condensate returning to the SGs. *(Since V 2.2.26.223, outdoor climate & seasons directly affect cooling water temperature!)*
+  - **`COOLING PUMP SPEED` (`D1 Pump`):** Pumps cold water from the Cooling Tower basin through the Condenser's cooling tubes. Too low → condenser heats up, pressure climbs, condensation stalls; too high → wastes auxiliary power and overcools condensate returning to the SGs. *(Outdoor climate & seasons directly affect cooling water temperature.)*
 - **Retention Tank Mini-Gauges:**
   - `RETENTION TANK LEVEL` (`0–100%`): Keep in the healthy middle band (~30%–70%). **Too dry** → starves and damages the Electric Vacuum Pump (triggers `Condenser Retention Tank Low Volume` alarm); **too full** → floods the tank and causes vacuum collapse!
   - `STEAM JET EJECTOR MOTIVE FLOW RATE` (`0–100%`): Indicates steam driving the ejector during ejector-only mode.
@@ -461,7 +462,7 @@ Using the **Venturi effect**, a small stream of high-pressure **motive steam** a
   - **Outflow (drains tank):** The **`ELECTRIC VACUUM PUMP`** (`STARTUP MODE` drains fast; `OPERATIONAL MODE` drains moderately).
   - If Retention Tank is **dropping** while the vacuum pump runs → open `SMSI`/`OMSI` more (or switch pump from `STARTUP` to `OPERATIONAL` mode). If **rising** → dial `SMSI`/`OMSI` down slightly (or pulse `STARTUP MODE` briefly).
 - **Switching to Self-Sustaining Ejector-Only Mode (Zero Vacuum-Pump Power!):**
-  - On post-V 2.2.25.222 builds, once steady turbine steam flow exceeds **~5 kg/min** (more comfortably ≥10–20 kg/min for strong margin) and the Retention Tank sits nicely in the middle green band:
+  - Once steady turbine steam flow exceeds **~5 kg/min** (more comfortably ≥10–20 kg/min for strong margin) and the Retention Tank sits nicely in the middle green band:
     1. Turn **`ELECTRIC VACUUM PUMP` OFF**.
     2. Open **`CONDENSATE RETURN VALVE`** (even `1%–5%`—or higher—routes condensate back and pins Retention Tank level steady).
     3. Open **`OMSI`** (and **`SMSI`** if you're using Bypass) high (e.g., `70%–100%`) and verify `VACUUM` holds solid! *(Note: you will always lose a tiny dip of vacuum right during handoff before it stabilizes; if vacuum keeps falling, re-enable the Electric Vacuum Pump in `OPERATIONAL MODE` and close `CONDENSATE RETURN` back to `000%`!)*
@@ -496,14 +497,14 @@ High-pressure steam blasts across rows of precision-curved airfoil blades inside
 ![Live Generation & Grid Synchronization Example](manual_images/panel_generation_live_sync.jpg)
 *Live running example (`GEN 03` generating **41 MW** at **3060 RPM**, **50.0 Hz**, **20,377 V**, **2,056.4 A** against `GRID` **36 MW / 22,000 V / 50.0 Hz**). Notice the `TRANSFORMERS` column reading `00000`—a classic mistake showing why you must verify your active transformer is connected in the Distribution Hall!*
 
-#### Panel Instruments & Controls (Updated for V 2.2.26.229)
+#### Panel Instruments & Controls
 - **Turbine Monitors (`01` / `02` / `03` = High-Pressure Turbines):**
   - Watch `PRESSURE`, `TEMPERATURE`, and **`TORQUE`** (nominal torque reference = **33**).
-  - **Torque Limits:** Minimum torque to stay synchronized is **~2.0–2.8** (roughly **~8–9 MW** floor per turbine; below this the turbine stalls and desyncs!). Above **100% torque**, turbines now wear proportionally faster (V 2.2.26.225); above **110%**, `TURBINE OVERLOAD` alarms (scaling properly with turbine power upgrades since V 2.2.26.228).
+  - **Torque Limits:** Minimum torque to stay synchronized is **~2.0–2.8** (roughly **~8–9 MW** floor per turbine; below this the turbine stalls and desyncs!). Above **100% torque**, turbines wear proportionally faster; above **110%**, `TURBINE OVERLOAD` alarms (scaling with turbine power upgrades).
 - **Electric Generation Matrix (`GEN 01–03` vs. `GRID`):**
   - Displays live `kW/MW`, `RPM`, `V`, `Hz`, and stator load current `A` (auto-switching to `kA` above 9,999.9 A; follows $I = P / V$, reading `0` while breaker is open).
   - Check the small indicator LEDs below each column: **`MINIMUM TORQUE REACHED`**, **`STABLE RPM`**, `CIRCUIT BREAKER CLOSE`, and `SYNC`.
-  - **Generator Overload Alarm (V 2.2.26.228):** Sounds above **110% of rated generator capacity**.
+  - **Generator Overload Alarm:** Sounds above **110% of rated generator capacity**.
 - **`TURBINE BYPASS VALVES` (`01–03` + `LINK`):** Divert SG steam directly into the Condenser around the turbines (capped at `opening × bypass line capacity` so MSCVs keep control). Useful during startup warmup or emergency steam dumping—during steady power ops, prefer controlling reactor heat & MSCV rather than wasting steam through bypass.
 - **`TORQUE STABILIZER` (`ON`/`OFF`):** Dampens generator power jitter. Engage **only once inside normal operating range** (Easy/Normal: aggressive ±4% hold; Advanced: smooth damping without artificial lock).
 - **`TURBINE TRIP` (Guarded Red Button):** Instantly dumps turbine steam to the emergency condenser and trips the breaker open.
@@ -521,14 +522,14 @@ High-pressure steam blasts across rows of precision-curved airfoil blades inside
 Power flows strictly in sequence: **`1. Electric Generation` → `2. Resistor Banks (surplus dump)` → `3. Transformers → City Grid`**.
 - **Resistor Banks (`01–04`):** Each bank holds 4 replaceable resistor blocks (25% capacity each). Arm banks via `RESISTOR BANK SWITCHES` (`01–04` + green **`MAIN`**).
   - **`RESISTOR BYPASS`:** `AUTO BYPASS ON` automatically shunts every kW above `DIVERT SURPLUS FROM` (city demand) into the resistor banks; `OFF` allows manual `%` diversion (`25%` / `50%` / `100%` presets). *(Note: Flipping the physical `BYPASS` lever down in the Transformer Room disables Control Room control!)*
-  - **Thermal Limits & Upgrades:** Sustained dumping heats resistor blocks (`TEMPERATURE 01–04`, `RESISTANCE BANK OVERHEATED` alarm) and burns them out (must take bank offline to replace blocks manually, unless AO has the *Maintain Resistor Banks* upgrade). Switched-off/unloaded banks cool down automatically (V 2.2.26.224–228). The `Increase Absorption` upgrade adds +10%/level (fully upgraded Class A bank jumps from **90 MW → 135 MW**, V 2.2.26.227).
-- **Transformers (`01–03`):** Monitor `MAXIMUM CAPACITY`, `POWER DELIVERED`, `VOLTAGE` (`220 kV` at nominal speed, V 2.2.26.226), `DEMAND EXCEEDED` (>110% demand, stronger >150%), and `DISCONNECTED FROM POWER GRID`.
-  - **Overload & Wear Rules (V 2.2.26.225–227):** Running a transformer **above 120% load damages integrity** (raisable via the 4-level `Overload Protection` upgrade). Normal wear scales with load—running at 50% load doubles transformer maintenance life!
+  - **Thermal Limits & Upgrades:** Sustained dumping heats resistor blocks (`TEMPERATURE 01–04`, `RESISTANCE BANK OVERHEATED` alarm) and burns them out (must take bank offline to replace blocks manually, unless AO has the *Maintain Resistor Banks* upgrade). Switched-off/unloaded banks cool down automatically. The `Increase Absorption` upgrade adds +10%/level (a fully upgraded Class A bank rises from **90 MW → 135 MW**).
+- **Transformers (`01–03`):** Monitor `MAXIMUM CAPACITY`, `POWER DELIVERED`, `VOLTAGE` (`220 kV` at nominal speed), `DEMAND EXCEEDED` (>110% demand, stronger >150%), and `DISCONNECTED FROM POWER GRID`.
+  - **Overload & Wear Rules:** Running a transformer **above 120% load damages integrity** (raisable via the 4-level `Overload Protection` upgrade). Normal wear scales with load—running at 50% load doubles transformer maintenance life!
   - **No Transformer Trap:** If zero transformers are connected while turbines generate power, 100% of electricity dumps into the Resistor Banks—and any excess beyond bank capacity **immediately damages the turbines**!
 
 ### Operator Intuition & Common Pitfalls
 - **Mastering Early-Game Low Demand (~10–20 MW):** Beginners often start the reactor way too hot (350 °C + high primary pump), flood the turbine with steam, and then burn out resistor banks trying to hit tiny 10–15 MW early demand. Instead, **run cooler (~250–290 °C)** with gentle primary flow (15%–25%), throttle `MSCV` low, keep just enough steam to hold `TORQUE > 3` and keep vacuum steady, and use Resistor `AUTO BYPASS` only briefly during transients!
-- **Unstable Grid Event (V 2.2.26.223–225):** Once connected to the grid, your generator now follows grid frequency automatically—don't panic-click RPM buttons! Focus strictly on adjusting **power output** up when grid frequency drops and down when frequency rises.
+- **Unstable Grid Event:** Once connected to the grid, your generator follows grid frequency automatically—don't panic-click RPM buttons! Focus strictly on adjusting **power output** up when grid frequency drops and down when frequency rises.
 - **Check `TOTAL DEMAND = DAILY + EVENTUAL`:** Read the Main Status Screen (`panel_control_room_live.jpg`) regularly—`EVENTUAL` surges (heatwaves, neighboring plant trips) can double demand suddenly and drop right back down hours later.
 
 > ### Real-World Comparison: Inside a Nuclear Turbine Hall
@@ -557,34 +558,132 @@ Xenon disappears in **two ways**: (a) natural radioactive decay ($t_{1/2} = 9.14
 - **Power Increase:** Higher neutron flux immediately **burns off** existing $^{135}\text{Xe}$ → Xenon *dips* temporarily (boosting reactivity even further!) before fresh $^{135}\text{I}$ decays hours later and lifts Xenon to a higher steady equilibrium.
 - **Power Decrease / Shutdown ("The Iodine Pit"):** Dropping power cuts Xenon burnout instantly, yet all the $^{135}\text{I}$ already sitting in the fuel keeps decaying into $^{135}\text{Xe}$ with a 6.57-hour half-life! Xenon skyrockets, peaking around **~6–10 hours after shutdown** before finally decaying away by **~15–40 hours**. On *Advanced* difficulty, if Xenon peaks deeply enough, even pulling rods wide open may not overcome the poison until it decays!
 
-> **Update Note (V 2.2.26.223+):** As of V 2.2.26.223, *Nucleares* replaced its old fixed 6 h / 9 h batch timers with **real exponential half-life decay** for Iodine-135 and Xenon-135!
-
 #### 2. Boric Acid ("Chemical Shim"), Ion Exchange & Coolant pH
 Why use dissolved **Boric Acid ($\text{H}_3\text{BO}_3$)** when you already have 72 control rods?
 - **Uniform Flux Control:** Control rods push down locally at the top of the core, skewing the neutron flux and causing uneven fuel burnup and hot spots. Dissolved $^{10}\text{B}$ distributes **perfectly evenly throughout every millimeter of primary water**, allowing real PWRs to park control rods almost fully withdrawn and smoothly compensate for slow fuel burnup and Xenon swings by adjusting boron concentration (**ppm**).
 - **Removing Boron via Ion Exchange:** Adding boron ("borating") is easy—just inject boric acid concentrate. Removing boron ("diluting") sends a sidestream of primary water through an **Ion-Exchange Resin Column** that chemically traps borate ions without draining primary water volume. Once the resin saturates, operators regenerate its capacity using **Sodium Hydroxide ($\text{NaOH}$)**.
-- **Alkaline pH & Corrosion Prevention:** Hot acidic water aggressively corrodes steel pipes, seizing valves and fouling heat exchangers. Keeping primary coolant mildly alkaline (**pH 7–9**) forms a thin, protective oxide layer on steel surfaces.
+- **Alkaline pH & Corrosion Prevention:** In real PWRs, hot acidic water aggressively corrodes steel pipes, seizing valves and fouling heat exchangers, so operators keep primary coolant mildly alkaline to form a protective oxide layer. *(In *Nucleares*, pH is **not** something you have to actively manage during normal operation—it is only a concern if you accidentally pump the wrong chemical into the wrong pipes; see Playbook 4 below.)*
 
-### Plumbing & Control Systems: Chemical Room & Truck Unloading
+### Plumbing & Control Systems: Where Everything Lives
+
+Day-to-day chemistry operations (**boron dosing** and **boron filtration**) are run directly from the **Control Room** (`CHEMICAL TREATMENT` console). Adding boron requires **no valves at all**, and once the Ion Exchange loop valves are open, you can start or stop boron filtration right from your Control Room desk. You only need to leave the Control Room for **periodic maintenance and tank-refilling tasks**—regenerating a saturated Ion Exchange Column with NaOH (or checking pump fuses) in the **Chemical Treatment Room**, and setting the manual wall valves (`C01`/`C02`/`C03`) when refilling storage tanks from tanker trucks in the **Chemical Loading Room**. *(UI heads-up: the valve lights on the consoles are **read-only status indicators**, not clickable switches—the physical valves sit on the pipes in the Chemical Treatment and Loading rooms.)*
+
+| Location | Role | Console / Equipment | What You Control Here |
+| :--- | :--- | :--- | :--- |
+| **1. Control Room** | **Standard Operations** | **`CHEMICAL TREATMENT`** console + overhead **`Chemical system`** mimic | • **Boric Acid Dosing** (`BORON PER MINUTE` — no valves needed)<br>• **Boron Filtration** (`ION EXCHANGE` filter pump)<br>• Remote **Truck Transfer Pump** (`R02`, after setting L2 wall valves)<br>*(Read-only valve status lights; no NaOH Cleaning Pump switch or Waste Tank dial—check overhead mimic for Waste %)* |
+| **2. Chemical Treatment Room (L0–L2)** | **Periodic Maintenance & Column Cleaning** | **Local Chemistry & Freight Console** + physical tanks, pumps, Ion Column, manual valves & **wall fuse boxes** | • **`ION EXCHANGE CLEANING SYSTEM`** *(NaOH regeneration — ONLY here!)*<br>• Duplicate Dosing, Filtration & Freight Pump controls<br>• Physical manual valves (`ION EXCHANGE INLET/OUTLET`, `VALVE M01` Rinse fill, Rinse & NaOH outlets, tank `PURGE VALVE`s)<br>• Pump **wall fuse boxes** |
+| **3. Chemical Loading Room (L2)** | **Tank Refilling (Trucks)** | **`CHEMICAL TRANSFER PANEL`** + **3 manual wall valves** directly to its left | • **Manual Truck Valves** (`C01` Boric Acid, `C02` NaOH, `C03` Diesel)<br>• **Transfer Pump (`R02`)** & `ENTRY GATE` |
 
 ![Chemical Treatment Room, Chemical Loading Room & Genset Plumbing](manual_images/diagram_chemical_loading.png)
-*Zoomed chemical & fuel-delivery schematic from `full_diagram.png`: Chemical Treatment Room L0–L2 (left — Boric Acid 100 kL, Cleaning Water 80 kL via `M01`, NaOH 100 kL, Boric Acid Dosing Pump, Boron Filter Pump, Cleaning Pump, Ion Column, Chemical Waste 200 kL), Chemical Loading Room L2 (right — `R02` External Chemical Pump + tanker truck → `C01` Boron / `C02` NaOH / `C03` Diesel reserves), and Genset Room (bottom right).*
+*Complete chemical & fuel-delivery schematic from `full_diagram.png`: **Chemical Treatment Room L0–L2** (left — Boric Acid 100 kL, Cleaning/Rinse Water 80 kL filled via `M01`, NaOH 100 kL, Boric Acid Dosing Pump, Boron Filter Pump, Cleaning Pump, Ion Column, Chemical Waste 200 kL), **Chemical Loading Room L2** (right — `R02` External Chemical Pump + tanker truck → `C01` Boron / `C02` NaOH / `C03` Diesel reserves), and **Genset Room** (bottom right).*
+
+---
+
+#### Station 1: Control Room — `CHEMICAL TREATMENT` Console & Overhead Mimic
+
+![Overhead Chemical System Live Mimic Monitor](manual_images/screen_chemical_mimic.jpg)
+*Overhead **`Chemical system`** monitor above the Control Room chemistry console during live boron dosing (`Boron 49%`, `Dosing pump ON 30%`) — the quickest way to see every circuit at a glance: **Top:** `Boron` tank → `Dosing pump` → `Core` (no manual valve in the way!). **Bottom-left:** `NaOH` & `Water` tanks → manual valves → `Cleaning` pump → `Ion column` → `Waste` tank. **Right:** `Core` ↔ `Outlet`/`Return` manual valves ↔ `Filtering` pump ↔ `Ion column`.*
+
+![Control Room Chemical Treatment Console](manual_images/panel_chemical_control_room.jpg)
+*Control Room — **`CHEMICAL TREATMENT`** console during live operation (`BORON DOSING PUMP` green, `CURRENT: 015 g/M`, active `TOTAL BORON` and `DOSED BORON` strip charts, and `PRIMARY CIRCUIT pH` steady in the green band):*
+- **Top-Left — 6 Read-Only Valve Status Lights** *(NOT clickable buttons!)*:
+  - Row 1: **`ION EXCHANGE OUTLET`** & **`ION EXCHANGE INLET`** — status of the two manual green-pipe valves connecting the Core to the Ion Column (`Outlet` & `Return` on the overhead mimic).
+  - Row 2: **`NaOH OUTLET VALVE`** *(feeds the Cleaning Pump from the NaOH tank)* & **`NaOH INLET VALVE`** *(`C02` truck fill valve in Chemical Loading Room L2)*.
+  - Row 3: **`BORIC ACID INLET VALVE`** *(`C01` truck fill valve in Chemical Loading Room L2)* & **`M01 OUTLET VALVE`** *(confusing label: this is the **Water Tank Outlet Valve** feeding Rinse Water to the Cleaning Pump, NOT the `M01` fill valve!)*.
+- **Middle-Left — `CHEMICAL PUMPS` Status Grid:** `BORON DOSING PUMP`, `BORON FILTER PUMP`, `CLEANING PUMP` (`white` = energized/standby; `DRY` = empty tank or closed valve; `OVERLOAD` = fault).
+- **Center Charts & Gauges:** `TOTAL BORON` (`0–6,000 PPM`), `DOSED BORON` (`0–100 g/min`), `FILTERED BORON` (`0–20 PPM`); tank level dials (`SODIUM HYDROXIDE`, `RINSE WATER`, `BORIC ACID`); Core Boron (`PPM × 1000`); `CURRENT` dosing rate (`Max: 50 g/M` starter); `PRIMARY CIRCUIT pH` (green band **7–9**); `ABSORPTION CAPACITY` (Ion Column resin health `0–100%`); and a convenience **`REACTIVITY`** mirror (`COOL` / `CONSTANT` / `HEAT`).
+- **Desk Controls (Left → Right):**
+  1. **`TRANSFER PUMP` (`R02`):** Remote duplicate of the truck-unloading switches (`CONNECT TO FUEL TRUCK`, `RUN PUMP`). Handy *only after* you've already set the manual wall valves in Chemical Loading Room L2!
+  2. **`BORON PER MINUTE` Keypad:** Type a rate (`1–50 g/M`) and press green **`SET`** to start dosing; type **`0`** + **`SET`** to stop.
+  3. **Panel Activation Lever** *(silver/black lever with green LED)*: Powers this console ON/OFF.
+  4. **`ION EXCHANGE`:** Controls the **Boron Filter Pump** (`START`/`STOP`, rotary dial, `SLOW`/`MEDIUM`/`FAST` presets, `CURRENT`/`ORDERED` readouts).
+
+---
+
+#### Station 2: Chemical Treatment Room (L0–L2) — Local Console, Manual Valves, Tanks & Fuses
+
+![Chemical Treatment Room Console and Pump Fuse Box](manual_images/panel_chemical_room.jpg)
+*Chemical Treatment Room — **Local Freight & Chemistry Console** (plus wall-mounted **`BORON FILTER PUMP`** fuse box on the far right):*
+- **Left Half (Water Supply / Freight):** Live `Charging system` mimic screen, `EXTERNAL` / `INTERNAL RESERVOIR` gauges, `FREIGHT PUMPS` status, and `EXTERNAL WATER PUMP` / `INTERNAL WATER PUMP` switches (useful when refilling the 80 kL Rinse Tank via `VALVE M01`).
+- **Right Half (Local Chemistry — Exclusive Controls!):**
+  - **`ION EXCHANGE CLEANING SYSTEM`** *(leftmost desk block — **ONLY available in this room!**)*: Runs the **Cleaning Pump** (`START`/`STOP`, speed knob, `SLOW`/`MEDIUM`/`FAST`) to regenerate the Ion Column with NaOH.
+  - **`WASTE TANK` Gauge & Bar** + **`ABSORBED BORON` Chart:** Tracks the 200 kL Chemical Waste tank (receives spent NaOH/rinse exhaust) and historical Ion Column absorption capacity (`%`).
+  - **4 Valve Status Lights:** `ION EXCHANGE OUTLET`, `ION EXCHANGE INLET`, `NAOH OUTLET VALVE`, `M01 OUTLET VALVE`.
+  - **Wall Fuse Boxes** *(right of the console, e.g., `BORON FILTER PUMP — SHOCK HAZARD PANEL FUSES`)*: **If a chemical pump shows ready/white yet refuses to pump, walk here and check its wall fuse box!**
+
+![Manual Ion Exchange Inlet and Outlet Valves on Twin Green Pipes](manual_images/valves_ion_exchange.jpg)
+*Chemical Treatment Room (L1) — Twin green primary-sidestream pipes with manual blue-handled valves signed **`ION EXCHANGE INLET`** (foreground) and **`ION EXCHANGE OUTLET`** (background). Open both to filter boron out of the primary loop; close both before cleaning the column with NaOH. (Shown as `Outlet` / `Return` on the overhead mimic screen.)*
+
+![Ion Exchange Column in Chemical Treatment Room](manual_images/chem_ion_column.jpg)
+*Chemical Treatment Room (L1) — The tall black **Ion Exchange Column** itself, connected to the green filtration loop at top and bottom. (Visible top-left: the L2 catwalk holding the chemical tanks and their white/orange purge lines.)*
+
+![L2 Rinse Tank and NaOH Tank with Four Manual Valves](manual_images/chem_rinse_naoh_tanks.jpg)
+*Chemical Treatment Room (L2 catwalk) — **`RINSE TANK`** (left, black, 80 kL) and **`NaOH TANK`** (right, white, 100 kL) with **4 manual valves** in one view:*
+- **Top of black `RINSE TANK` (climb the black steps):** **`VALVE M01`** — inlet valve used to refill the Rinse Tank from Freight Pump `R01`.
+- **Center T-junction going down through the floor to the Cleaning Pump:** Two unlabeled outlet valves face each other into the T-piece—**left (black pipe, blue handle down)** is the Rinse Tank outlet (shown as **`M01 OUTLET VALVE`** on the panels and `Water` on the mimic), and **right (white stub, blue handle up)** is the NaOH Tank outlet (shown as **`NaOH OUTLET VALVE`** on the panels and `NaOH` on the mimic).
+- **Front-bottom of white `NaOH TANK`:** Small white pipe labeled **`PURGE VALVE`** — drains contaminated NaOH to Waste.
+
+![L2 Boric Acid Tank and Purge Valve](manual_images/chem_boric_acid_tank.jpg)
+*Chemical Treatment Room (L2 catwalk) — **`BORIC ACID TANK`** (100 kL). Notice the thick front-center orange outlet pipe has **no manual valve** (it feeds straight into the Boric Acid Dosing Pump → Core). The smaller orange pipe to the left is labeled **`PURGE VALVE`** for dumping contaminated boric acid to Waste.*
+
+---
+
+#### Station 3: Chemical Loading Room (L2) — Tanker Truck Unloading Panel & Wall Valves
 
 ![Chemical Transfer Panel in Chemical Loading Room L2](manual_images/panel_chemical_transfer.jpg)
-*Chemical Loading Room L2 — **Chemical Transfer Panel** (undocumented in official PDF): shows live valve states (green = open, red = closed) & reserve gauges for **Diesel Fuel (`C03`)**, **Sodium Hydroxide (`C02`)**, and **Boric Acid (`C01`)**, Transfer Pump status (`ACTIVATED`/`DRY`/`OVERLOAD`, truck presence/connection lights), desk `TANK REFILLING` protocol, and `ENTRY GATE` switches.*
+*Chemical Loading Room L2 — **Chemical Transfer Panel**: **1 shared Transfer Pump (`R02`) serves all 3 tanks.** The valve icons (green = open, red = closed) above the **Diesel Fuel (`C03`)**, **Sodium Hydroxide (`C02`)**, and **Boric Acid (`C01`)** gauges are **read-only status indicators—not controls!** Also shows Transfer Pump status (`ACTIVATED`/`DRY`/`OVERLOAD`, truck presence/connection lights), the desk `TANK REFILLING` checklist, and `ENTRY GATE` switches.*
 
-#### Managing Chemistry in *Nucleares* (Normal/Advanced with Chemistry Module)
-- **Boric Acid Dosing (`g/min`):** Injects boric acid into the primary loop.
-  - **Volume Space Required:** If your primary loop is 100% solid full, briefly open **`RCV`** to bleed a small volume into the Primary Storage Tank so the dosing pump has room to inject!
-  - **In-Game Boron Bonus:** Beyond acting like a smooth global control rod (so you can keep control rods high with plenty of maneuvering authority), higher boron concentration in *Nucleares* **directly suppresses Xenon formation from Iodine** (~1% reduction per 100 ppm, down to 50% floor) and removes Iodine-135 (at 40% rate on *Advanced*). Keep Iodine activity rate gently below ~3.5–5 to avoid violent Xenon waves!
-- **Boron Filtration (`Ion Column`):** Variable-speed **Boron Filter Pump** strips boron from primary water without reducing primary volume. Isolation valves (`Ion Column Inlet/Outlet`, `NaOH Tank Outlet`, `Water Tank Outlet`) are **physical manual valves** in the Chemical Treatment Room—keep NaOH valves **CLOSED** during normal filtration!
-- **Regenerating the Ion Column:** When Ion-Exchange absorption capacity drops, isolate the column from the primary loop, open the **NaOH Tank Outlet Valve**, and pump NaOH via the **Cleaning Pump** until Ion Column capacity turns green again (exhaust drains to the **200 kL Chemical Waste** tank). Close NaOH valves afterward before returning to primary filtration! *(Note: Although the official PDF describes following NaOH with a Cleaning Water rinse from `M01`, current game builds restore column capacity directly from NaOH alone—see [NUCLEARES_Manual_Errata.md](NUCLEARES_Manual_Errata.md).)*
-- **Coolant pH & Corrosion Rules:** Keep pH between **7 and 9** (outside this band, boron effectiveness drops up to 20%). Corrosion occurs when **pH < 6**, when **NaOH** enters intolerant piping, or during **fuel contamination** *(boric acid itself does not corrode pipes in-game)*.
-- **Unloading Chemical & Diesel Tanker Trucks (`R02` + `C01/C02/C03`):**
-  1. Order Boric Acid, Sodium Hydroxide, or Diesel Fuel via the Tablet Marketplace (**order before 12:00** for same-day delivery; bad weather can delay/split shipments).
-  2. Walk to **Chemical Loading Room L2** and open **ONLY the ONE manual valve** matching the arriving truck (**`C01`** = Boric Acid, **`C02`** = NaOH, **`C03`** = Diesel Fuel)—check the green/red icons on the Chemical Transfer Panel! **NEVER leave multiple valves open at once**, or you will contaminate all three tanks with the wrong chemical/fuel!
-  3. Confirm `TANK TRUCK IN TRANSFER ZONE` is green → flip **`CONNECT TO FUEL TRUCK`** to `START` (`TANK TRUCK CONNECTED` turns green) → flip **`RUN PUMP`** (`R02`) to `START` and watch the tank gauge fill.
-  4. When full (or truck empties), flip **`RUN PUMP`** to `STOP` → flip **`CONNECT TO FUEL TRUCK`** to `STOP` (Entry Gate lifts automatically so the truck departs) → close the manual valve!
+![Manual Chemical & Diesel Transfer Valves to the Left of the Chemical Transfer Panel](manual_images/valves_chemical_transfer.jpg)
+*Wall directly to the **left of the Chemical Transfer Panel** (Chemical Loading Room L2): the **3 physical manual valves** controlling which tank receives flow from the single Transfer Pump—blue **`DIESEL FUEL`** (`C03`) to the left of the doorway, and white **`NaOH TANK`** (`C02`) + brown/orange **`BORIC ACID TANK`** (`C01`) to the right.*
+
+---
+
+### Managing Chemistry in *Nucleares*: Step-by-Step Playbooks
+
+#### 1. Adding Boron ("Borating" — Reactivity Trim & Xenon Suppression)
+- **No manual valves required:** The **Boric Acid Dosing Pump** connects directly from the 100 kL Boric Acid tank to the Core (no isolation valve to open).
+- **Space Requirement (Common Gotcha!):** Boric acid is injected as a *liquid*. If your primary loop is 100% solid full, dosing stalls at `0 g/M`—briefly open **`RCV`** on the **Loop Overview panel** to bleed a small volume into the Primary Storage Tank so the pump has room to inject!
+- **Procedure (Control Room or Chemical Treatment Room):**
+  1. Confirm `BORIC ACID` tank has stock and the console Activation Lever LED is green.
+  2. On the **`BORON PER MINUTE`** keypad, type your desired rate (`1–50 g/M` on starter pump) and press green **`SET`**.
+  3. Watch `CURRENT` (`g/M`), `DOSED BORON`, and `TOTAL BORON` (`PPM`) climb. *(If `CURRENT` stays `000` despite primary room and tank stock, check the **Dosing Pump fuse box** in the Chemical Treatment Room!)*
+  4. To stop dosing, type **`0`** and press **`SET`**.
+- **Practical Strategy (*Advanced*):** Boron acts slowly—use **boron for steady base reactivity / Xenon control** and **control rods for immediate trims**. Pre-borating at startup (~300–3,000 ppm depending on fuel load) lets you park control rods high with generous maneuvering margin. In *Nucleares*, dissolved boron also **directly suppresses Xenon creation from Iodine** (~1% reduction per 100 ppm, down to 50% floor) and helps remove Iodine-135 (at 40% rate on *Advanced*). Keep Iodine activity rate gently below ~3.5–5 to avoid violent Xenon waves. *(Note: Full AO core maintenance resets core water and boron!)*
+
+#### 2. Removing Boron ("Diluting" via the Ion Exchange Column)
+Boron does not decay on its own—to lower core boron ppm without dumping primary coolant, run a sidestream through the **Ion Exchange Column** (does **not** reduce primary water volume!):
+1. Check **`ABSORPTION CAPACITY`** on the panel—if it is near `0%`, regenerate the column first (Playbook 3 below).
+2. Check the `ION EXCHANGE INLET` and `ION EXCHANGE OUTLET` indicator lights on the Control Room console (or `Outlet` / `Return` on the overhead mimic). If they are currently **`CLOSE`**, walk into the **Chemical Treatment Room (L1)** once and **manually OPEN** both green-pipe valves signed **`ION EXCHANGE INLET`** and **`ION EXCHANGE OUTLET`** *(pictured above)*—and confirm the L2 **`NaOH TANK`** and **`RINSE TANK`** outlet valves (`NaOH OUTLET VALVE` / `M01 OUTLET VALVE`) are **CLOSED**. *(Tip: Once open, you can leave both Ion Exchange valves open during normal operations so you can toggle filtration anytime from the Control Room—just remember to close them before cleaning the column with NaOH!)*
+3. On the **`ION EXCHANGE`** control block in the Control Room (or Chemical Treatment Room), flip **`START`** and set pump speed (`SLOW` / `MEDIUM` / `FAST` or rotary dial). Watch **`FILTERED BORON`** rise and **`TOTAL BORON`** fall. *(Most of the time, low speeds like 1–10% are plenty!)*
+4. When you reach your target boron ppm, flip **`ION EXCHANGE`** to **`STOP`**.
+
+#### 3. Regenerating ("Cleaning") the Ion Exchange Column with NaOH
+As the Ion Column absorbs boron, **`ABSORPTION CAPACITY`** drops toward `0%` and filtration slows down. You **must go to the Chemical Treatment Room** to clean it (the Control Room has no Cleaning Pump switch):
+1. Stop boron filtration (**`ION EXCHANGE` → `STOP`**) and **manually CLOSE** **`ION EXCHANGE INLET`** & **`ION EXCHANGE OUTLET`** (L1 green pipes) to isolate the primary circuit.
+2. Verify the **`SODIUM HYDROXIDE`** tank has stock and the **`WASTE TANK`** (200 kL) has space.
+3. Walk up to the **Chemical Treatment Room L2 catwalk** and **manually OPEN** the white-pipe outlet valve on the left end of **`NaOH TANK`** feeding the center T-junction (shows as **`NaOH OUTLET VALVE`** on the panels; keep the opposing black **`RINSE TANK`** outlet valve / `M01 OUTLET VALVE` **CLOSED**).
+4. At the **Chemical Treatment Room console**, turn ON **`ION EXCHANGE CLEANING SYSTEM`** (`START` + speed) and watch **`ABSORPTION CAPACITY`** and the **`ABSORBED BORON`** chart climb back to **100%** (exhaust drains automatically into the **200 kL Waste Tank**).
+5. When regenerated, flip **`ION EXCHANGE CLEANING SYSTEM`** to **`STOP`** and **manually CLOSE the `NaOH TANK` outlet valve** before reopening the Ion Column to the primary loop.
+6. **Rinse Water & Waste Tank Notes:**
+   - *Rinse Water (`M01 OUTLET VALVE`):* Ion Column capacity restores directly from NaOH alone—flushing with Rinse Water afterward has no measurable effect or progress indicator. To refill the black `RINSE TANK` from Freight Pump `R01`, climb the black stairs on its side and open **`VALVE M01`** on top.
+   - *Emptying the Waste Tank:* When the 200 kL Chemical Waste Tank fills up, scan/assign it to **AO** via Tablet Maintenance Tasks (`CHEMICAL WASTE` job).
+
+#### 4. Coolant pH, Corrosion & Contaminated Tank Recovery
+- **Not a Concern During Normal Operation:** You **do not** need to actively manage or adjust **`PRIMARY CIRCUIT pH`** during standard chemistry operations. Normal boric acid dosing, boron filtration, and isolated Ion Column cleaning will not push primary pH out of the green **7–9** band or corrode pipes (boric acid itself does not cause corrosion).
+- **Only a Risk from Cross-Contamination:** pH shifts, pipe/pump corrosion, and loop contamination only become a concern if you **accidentally pump the wrong chemical or fuel into the wrong circuit**—for example, leaving multiple truck valves (`C01`/`C02`/`C03`) open while unloading (sending Diesel or NaOH into the Boric Acid tank), or opening **`NaOH OUTLET VALVE`** while the Ion Column is still open to the primary loop. Outside the **7–9** pH band, boron effectiveness drops by up to 20%, and acid corrosion starts below **pH 6**.
+- **Cross-Contamination Recovery:** If you accidentally pump the wrong tanker into a tank (e.g., NaOH into Boric Acid or Diesel into NaOH), open that tank's physical **`PURGE VALVE`** (pictured on the front-bottom of **`NaOH TANK`** and front-left of **`BORIC ACID TANK`** above, or the fuel waste valve) to dump the contaminated mix and/or let AO clean it up.
+
+#### 5. Unloading Chemical & Diesel Tanker Trucks (`R02` + `C01/C02/C03`)
+> **Common Gotcha — 1 Pump, 3 Liquids, Manual Wall Valves:** The Chemical Transfer Station has only **one Transfer Pump (`R02`)** feeding all three tanks, and **there are NO valve controls on the Chemical Transfer Panel** (the green/red icons on the panel are status lights only, and the desk `TANK REFILLING` card does not remind you to switch valves!). The actual valves are the **three physical manual valves on the wall directly to the left of the panel** (flanking the doorway, pictured above).
+
+- *Ordering:* Order Boric Acid, Sodium Hydroxide, or Diesel Fuel via the Tablet Marketplace (**order before 12:00** for same-day delivery; bad weather can delay/split shipments).
+- **Loading Procedure:**
+  1. **Open the matching manual valve and CLOSE the other 2:** In **Chemical Loading Room L2**, walk to the wall directly to the left of the panel, **open ONLY the valve matching the arriving truck** (**`C03`** = blue `DIESEL FUEL`, **`C02`** = white `NaOH TANK`, **`C01`** = orange `BORIC ACID TANK`), and **close the other two**. Verify on the Chemical Transfer Panel that **only 1 valve icon is green** and the other 2 are red! **NEVER leave multiple valves open at once**, or you will contaminate the other tanks with the wrong chemical/fuel. *(Pro tip: Once you've pre-set the wall valves, you can actually operate Step 2 from either the Chemical Loading Room panel OR remotely from the Control Room `CHEMICAL TREATMENT` desk!)*
+  2. **Follow the `TANK REFILLING` guide printed on the station desk:**
+     - Confirm `TANK TRUCK IN TRANSFER ZONE` is green → **1. Connect to fuel truck** (flip `CONNECT TO FUEL TRUCK` to `START`; `TANK TRUCK CONNECTED` turns green).
+     - **2. Start pump & monitor fill level** (flip `RUN PUMP` to `START` and watch the target tank gauge fill).
+     - **3. Stop pump when transfer is complete** (flip `RUN PUMP` to `STOP`).
+     - **4. Disconnect fuel truck** (flip `CONNECT TO FUEL TRUCK` to `STOP`—the `ENTRY GATE` lifts automatically so the truck departs). Close the manual valve afterward so all lines stay safely isolated.
 
 > ### Real-World Comparison: Chernobyl's Xenon Trap & PWR Chemistry (CVCS)
 > - **The Chernobyl Xenon Prelude (April 26, 1986):** Before the fatal safety test, Chernobyl Unit 4 was held at half power for ~10 hours at grid-dispatcher request—building a massive **Iodine-135** inventory. When operators later dropped power to start the test, power plunged accidentally to ~30 MWth, plunging the core straight into a catastrophic **Xenon-135 Iodine Pit**. To pull the poisoned reactor back up to 200 MWth, operators withdrew almost all control rods far beyond safety limits—leaving the core completely stripped of emergency shutdown margin seconds before the test began!
@@ -602,11 +701,11 @@ That is why every nuclear station enforces **three redundant layers of internal 
 2. **Emergency Diesel Generators (EDGs — up to 2 Generator Groups):** Heavy industrial diesels that start in **Manual** (`Start`/`Stop`) or **Automatic** mode whenever offsite power fails (`Starting` light blinks green/yellow during priming/ignition; goes dark once online). Watch `% Fuel / Hour` and refill from the Diesel Reserve Tank (`C03`).
    - **CRITICAL IN-GAME HAZARD (Genset Room Wall Sign):** **`DANGER: Diesel generator may EXPLODE when blue fuel valve is open.`** Always close the manual blue fuel transfer valve on the diesel generator after refilling its internal tank and **before starting the engine**!
 3. **Emergency DC Battery Rack:** Instant, zero-delay uninterruptible backup bridging the gap while diesel generators spin up (`Manual: Use/Charge` or `Automatic` mode).
-   - **Updated Battery Rules (V 2.2.26.225–228):** You can install a maximum of **20 batteries total** across all classes; **batteries now degrade in health with charge cycles** (inspect health in the info panel & backpack), and capacity counts only intact, charged cells!
-   - **Total Blackout Note (V 2.2.26.228):** Plant alarm sirens and red beacons run on their own electrical bus—if *every* power source dies, alarms go eerily silent. *(Pro tip: if running on batteries with Dynamic Lighting enabled, turn off unnecessary room lights to stretch battery runtime!)*
+   - **Battery Limits & Health:** You can install a maximum of **20 batteries total** across all classes; **batteries degrade in health with charge cycles** (inspect health in the info panel & backpack), and capacity counts only intact, charged cells!
+   - **Total Blackout Behavior:** Plant alarm sirens and red beacons run on their own electrical bus—if *every* power source dies, alarms go eerily silent. *(Pro tip: if running on batteries with Dynamic Lighting enabled, turn off unnecessary room lights to stretch battery runtime!)*
 
-### Weather, Seasons & Environmental Coupling (V 2.2.26.223+)
-Each new game begins in a specific **Climate Zone & Season** tracked on the redesigned **5-Day Weather Monitor** above the control desk (`panel_control_room_live.jpg`):
+### Weather, Seasons & Environmental Coupling
+Each new game begins in a specific **Climate Zone & Season** tracked on the **5-Day Weather Monitor** above the control desk (`panel_control_room_live.jpg`):
 - **Outdoor Air Temperature:** Directly impacts **Cooling Tower** heat-rejection efficiency (hot summer afternoons require faster Cooling Pump speeds; freezing winter nights chill the condenser effortlessly) and causes **Steam Generators and the reactor** to lose ambient heat every cycle!
 - **Logistics:** Severe weather can delay or split supply and chemical truck deliveries—always keep comfortable reserves of boron, diesel, oil, and spare parts!
 
@@ -625,7 +724,7 @@ Each new game begins in a specific **Climate Zone & Season** tracked on the rede
 ### Operational Assistant (AO) & Plant Maintenance
 - **AO (`TAB`):** Operates ~8–10 h per charge (unresponsive on charger; *Preventive Maintenance DLC* adds the localized **Wear Trends** app). Run **Preventive Maintenance Reports** and **Plant Situation Analyses** regularly. *(Warning: issuing any new command suspends AO's active operational automation!)*
 - **What AO Repairs vs. Manual Operator Tasks:**
-  - **Pipes, Vessels, Pumps & Core:** Handled by **AO** via Tablet Maintenance Tasks (**note: the manual welder was removed from the game!** AO only generates repair tasks once a component exceeds **10% wear**). Core maintenance on *Advanced* is permitted once cooled below **130 °C**.
+  - **Pipes, Vessels, Pumps & Core:** Handled by **AO** via Tablet Maintenance Tasks (AO generates repair tasks once a component exceeds **10% wear**). Core maintenance on *Advanced* is permitted once cooled below **130 °C**.
   - **Manual Tasks You Still Handle:** Refill circulation pump **oil**; swap burned **resistor blocks** while the bank is offline; repair accessible **cables** with the Clamp (fitted with resistors if energized); replace blown **fuses** (e.g., Control Rod Mechanical Room at the very bottom of containment!); manually open/close **`M01–M03`**, **`C01–C03`**, **Relief Tank drain**, and **blue diesel fuel valves**; operate the **Crane** manually if rod drive motors lock.
 
 ### Core Meltdown ("Core Fusion") Emergency Sequence
@@ -644,7 +743,7 @@ If cooling fails and fuel overheats into meltdown, a countdown begins with two c
 
 ## 12. Operator Playbook: Complete Checklists & Emergency Diagnostics
 
-### A. Cold-and-Dark Reactor Startup (V 2.2.26.229)
+### A. Cold-and-Dark Reactor Startup
 1. **Energize Plant & Panels:** Confirm house power (External Supplier, Diesel Gen—*blue fuel valve CLOSED!*—or Batteries) → flip **Panel Activation Levers** ON → set `OPERATING MODE` to **`NOMINAL`**.
 2. **Align All Valves (`Loop Overview` & `Drain System`):**
    - Active loop valves (`C1–C6` on 1-loop start; add `A1–A6`/`B1–B6` for multi-loop) = **`100%`**.
@@ -659,10 +758,13 @@ If cooling fails and fuel overheats into meltdown, a countdown begins with two c
    - Primary Pump (`03`, or active loops): **20%–50%** *(start low on low-demand early saves!)*.
    - Secondary Pump (`03`): **15%–25%**.
    - Condenser Cooling Pump (`D1`): **10%–25%** *(adjust for outdoor season)*.
-6. **Confirm Rods & Request Permission:** Verify Control Rods are **`100.0%` inserted**, active `CONTROL ROD BANKS` switches are **ON** *(Banks 1–3 on Advanced!)*, and `CONTROL ROD MOTOR POWER` is ~25%. Request **City Startup Permission** on the Tablet.
-7. **Load Fuel & Approach Criticality:**
+6. **Pre-Borate Primary Loop *(Optional — Advanced / Chemistry Enabled)*:**
+   - Before going critical, dose **Boric Acid** from the Control Room `CHEMICAL TREATMENT` console (e.g., **~2,000–3,500 ppm** for a 3-bay *Advanced* core; lower for 1 bay). Leave slight headroom below 100% primary fill—or briefly pulse **`RCV`** on the **Loop Overview panel**—so the dosing pump has space to inject liquid.
+   - Pre-borating suppresses Xenon-135/Iodine-135 buildup from the start (avoiding a reactivity bump when adding boron after Xenon has already accumulated) and gives steadier reactivity control with more rod-withdrawal margin.
+7. **Confirm Rods & Request Permission:** Verify Control Rods are **`100.0%` inserted**, active `CONTROL ROD BANKS` switches are **ON** *(Banks 1–3 on Advanced!)*, and `CONTROL ROD MOTOR POWER` is ~25%. Request **City Startup Permission** on the Tablet.
+8. **Load Fuel & Approach Criticality:**
    - On the **Fuel Panel**, select loaded bay(s) on `FUEL CELL BAY` keypad (hatch `SHUT`) → press **`LOWER PISTON / LOAD FUEL`**.
-   - Withdraw active rod banks in **small steps** (`100% → 95% → 90% → 85%`), pausing between moves to watch `REACTIVITY`.
+   - Withdraw active rod banks in **small steps** (`100% → 95% → 90% → 85%`, or further if you pre-borated), pausing between moves to watch `REACTIVITY`.
    - The moment `CRITICAL MASS` lights and `REACTIVITY` tips gently into `HEAT`, stop withdrawing! As `INTERNAL TEMPERATURE` approaches your target (**~260–300 °C** for low early demand, **~320–350 °C** for higher output), nudge rods back in 1%–2% until `REACTIVITY` parks squarely on **`CONSTANT`**.
 
 ### B. Stabilization, Vacuum & Grid Synchronization
@@ -718,3 +820,33 @@ If cooling fails and fuel overheats into meltdown, a countdown begins with two c
 | **Diesel Generator explodes or won't power plant** | **Blue manual fuel valve left open**, out of fuel, or switched off | **Always close the blue fuel valve** on the diesel engine before starting! Check `C03` fuel reserve and Genset Room switches. |
 | **Cannot fill Core Pool Tank or Primary Tank** | Wrong manual valve lineup (`M01`/`M02`/`M03`) | Check `Charging system` screen: open **only `M02`** (Core Pool Tank) or **only `M03`** (Primary Tank) in Reactor Core Containment Room L0; run `R00` & `R01`. |
 | **Control Rods won't move & AO finds no fault** | Blown fuse in **Control Rod Mechanical Room** (bottom of containment) | Grab a spare fuse, take the stairs all the way down to the bottom of the reactor core room, and replace the blown fuse! |
+
+---
+
+## 13. Visiting the Core: Walking Inside the Reactor Vessel
+
+Ever wanted to walk right inside a nuclear reactor? In *Nucleares*, you actually can *(strongly **not** recommended in real life!)*.
+
+The *Nucleares* reactor vessel is split into **two accessible internal floors**:
+- **Upper Core Floor:** Houses the upper half of the control rod assemblies. To visit it, drain the surrounding **Core Pool** using **`CORE POOL PUMP → REMOVE`** on the **Freight Pump Console**. *(Warning: Climbing down a ladder into a flooded pool can drown you!)*
+- **Lower Core Floor:** Houses the **fuel cells** themselves. To enter safely, you must drain the **Core Pool** *and* completely drain the **Core Vessel**—which takes a while! With the reactor cold and shut down, open **`RCV`** (`Recirc Valve`) on the **Loop Overview panel** to drain primary coolant into the Primary Circuit Storage Tank (also open **`CST DRAIN VALVE`** on the Loop Overview panel if the storage tank fills up) and wait until the **`CORE VESSEL`** gauge reads **zero**. *(Note: Do **not** use `VENT CORE VALVE 01` on the Drain System panel for this—it only vents steam/vapor in emergencies and will not drain liquid water from the core!)*
+
+![Core Vessel Gauge Reading Zero](manual_images/core_vessel_empty.png)
+*Wait until the **`CORE VESSEL`** level gauge drops all the way to **`0`** (red light lit)—if water remains inside, the lower floodgate desk will refuse with `Hatch is submerged`.*
+
+### How to Get Inside
+1. With the reactor cold and both the Core Pool and Core Vessel completely drained, walk into the **Fuel Distribution Hall** (Containment) and descend the long staircase down to the reactor access levels.
+2. At the **`LOWER CORE`** entrance, use the small console on the right to open the **lower floodgates**, then press the red button beside the glowing green indicator to swing open the giant armored **`LOWER CORE`** pressure door and extend the walkway straight inside:
+
+![Open Lower Core Armored Pressure Door and Floodgate Console](manual_images/core_lower_door.jpg)
+*The armored **`LOWER CORE`** pressure door swung open (green access light lit, floodgate console on the right). Remember to close both the armored door and floodgates afterward—their status lights (`CORE ACCESS GATE OPEN`, `CORE FLOODGATE OPEN`, `UPPER CORE...`) appear on the Control Room's Containment Building Panel!*
+
+3. Step across the bridge into the heart of the vessel. With a fuel cell lowered into its bay, you can stand inches away from an **unsealed fuel cell** surrounded by the green control rods.
+
+![Inside the Drained Reactor Core Next to an Unsealed Fuel Cell](manual_images/core_inside_fuel.jpg)
+*Inside the drained Lower Core: an unsealed, glowing cyan fuel assembly seated in its central bay, ringed by the control rod cluster.*
+
+> ### Real-World Comparison: Could You Ever Walk Inside a Real Reactor Vessel?
+> - **No Side Doors at 155 Bar:** A real PWR Reactor Pressure Vessel is a seamless forged steel cylinder with walls **20+ cm (8+ inches) thick** engineered to contain 155–160 bar of superheated water and intense neutron bombardment for 60+ years. It has **no side floodgates or walk-in armored doors**—the only way in is unbolting the massive hemispherical top head during a refueling outage, while flooding the entire cavity above it with **7–10 meters of borated water** for radiation shielding.
+> - **Why Pulling Control Rods to `0%` Does Nothing in a Dry Core:** In both *Nucleares* and real Pressurized Water Reactors, **water is the neutron moderator**. Without water to slow fast fission neutrons down to thermal speeds, $^{235}\text{U}$ cannot sustain a chain reaction—even with every control rod completely withdrawn!
+> - **Fresh vs. Irradiated Fuel (Why Standing Next to Fresh Fuel Doesn't Kill You):** Surprisingly, standing inches from a **brand-new, un-irradiated** uranium fuel assembly is safe in real life too! Fresh enriched $\text{UO}_2$ ($3\text{–}5\%$ $^{235}\text{U}$) emits weak alpha particles completely stopped by its zirconium cladding (technicians inspect fresh assemblies up close wearing clean cotton gloves). Fuel only becomes lethally radioactive **after undergoing nuclear fission**, when it fills with intense gamma-emitting fission products ($^{137}\text{Cs}$, $^{131}\text{I}$, $^{90}\text{Sr}$). *(Similarly, in *Nucleares*, intact fresh fuel at 100% integrity won't irradiate the core room—radiation zones trigger once fuel is mechanically ruptured by dropping it, overheated/damaged below 100% integrity, or thermally stressed while hot. And the dramatic cyan glow in dry air is pure artistic license: real Cherenkov radiation only glows underwater!)*
