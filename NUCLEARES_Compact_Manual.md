@@ -31,7 +31,7 @@ Strip away the concrete domes, glowing gauges, and warning sirens, and a commerc
 What makes nuclear power unique—and why it demands every panel in your control room—are **four fundamental physical realities**:
 1. **Radiation Containment:** Fission splits uranium nuclei into intensely radioactive fission products. The water touching the fuel must stay sealed inside a thick containment building and **never** reach the turbines or the outside environment.
 2. **Subcooled High-Pressure Water:** Water in a PWR does two jobs simultaneously: it carries heat away (**coolant**) and slows fast neutrons down so they can split more uranium (**moderator**). If that water boils inside the core, cooling collapses and the reaction destabilizes. Therefore, the primary circuit is pressurized to **~160 bar** (160 times atmospheric pressure) so water stays liquid even at **320–350 °C**.
-3. **Self-Sustaining Chain Reaction & Delayed Neutrons:** Unlike a furnace that goes dark the instant you cut the fuel valve, a reactor runs on a neutron population balance (**criticality**), poisoned over hours by invisible fission products (**Iodine-135 → Xenon-135**) and governed by temperature feedback.
+3. **Self-Sustaining Chain Reaction & Delayed Neutrons:** Unlike a furnace that goes dark the instant you cut the fuel valve, a reactor runs on a neutron population balance (**criticality**), poisoned (poison being a substance that **slows** the chain reaction) over hours by invisible fission products (**Iodine-135 → Xenon-135**) and governed by temperature feedback.
 4. **Decay Heat Never Turns Off Instantly:** Even seconds after you slam every control rod all the way in (a **SCRAM**), radioactive fission products inside the fuel keep decaying and releasing **~6.5% of full thermal power**—tens to hundreds of megawatts of heat that will melt the core if cooling stops!
 
 ![Live Control Room Overview](manual_images/panel_control_room_live.jpg)
@@ -42,40 +42,41 @@ Difficulty is selected when creating a new game and saved per slot (up to **50 s
 
 | System / Rule | Easy | Normal | Advanced *(Most Realistic)* |
 | :--- | :--- | :--- | :--- |
-| **Reactor thermal model** | Simplified (temp compensator ON) | Simplified (temp compensator ON) | Realistic (no compensator; fuel has real thermal inertia) |
-| **Starting core** | 1 fuel block, 1 rod bank (8 rods) | 1 fuel block, 1 rod bank (8 rods) | 3 fuel blocks, 3 rod banks (24 rods) |
-| **Decay heat after shutdown** | 50% for 30 min | 50% for 30 min | **6.5% for 120 min** (mirrors real post-SCRAM decay curve) |
-| **Post-shutdown Xenon peak** | None | None | Peaks ~6 h after shutdown; clears by ~15 h |
-| **Boron vs. Iodine removal** | Standard rate | Standard rate | ~40% of standard rate |
-| **Core maintenance temp** | Standard | Standard | Allowed below **130 °C**; time skip allowed while cooling |
-| **Chemistry module** | Optional | Optional | **Always ON** |
-| **Torque stabilizer** | Aggressive (±4% dead zone) | Aggressive (±4% dead zone) | Smoothed (no fixed output hold) |
-| **Demand curve** | −25% (with *Demand follows level*) | Full curve | Full curve |
-| **City excess tolerance (+10%)** | Not applied | Applied | Applied |
-| **Out-of-sync grid breaker** | No damage | Equipment damage | Equipment damage |
-| **Unauthorized supply cut** | No license loss | License loss after 12 h | License loss after 12 h |
-| **NAEC Audits** | None | Every 5 days (from Day 10) + post-emergency | Every 5 days (from Day 10) + post-emergency |
-| **Prestige points** | Daily per MWh + objectives | Objectives + 65,500 audit bonus (≥90% demand met) | Objectives + 65,500 audit bonus (≥90% demand met) |
-| **Repair costs** | −25% | Normal | Normal |
-| **Shutdown refusal** | Never | 1 in 5 refused (blocks rest of day) | 1 in 5 refused (blocks rest of day) |
-| **Frozen time cost** | 5 pts / real sec (free in Tutorial) | 50 pts / real sec | 50 pts / real sec |
-| **Crane with critical alarms** | Enabled | Locked | Locked |
-| **Analog meters without power** | Work | Do not work | Do not work |
+| **Reactor thermal model** | *Same as Normal* | Simplified (temp compensator ON) | **Realistic** (no compensator; fuel has real thermal inertia) |
+| **Starting core** | *Same as Normal* | 1 fuel block, 1 rod bank (8 rods) | **3 fuel blocks, 3 rod banks (24 rods)** |
+| **Decay heat after shutdown** | *Same as Normal* | 50% for 30 min | **6.5% for 120 min** (mirrors real post-SCRAM decay curve) |
+| **Post-shutdown Xenon peak** | *Same as Normal* | None | **Peaks ~6 h after shutdown; clears by ~15 h** |
+| **Boron vs. Iodine removal** | *Same as Normal* | Standard rate | **~40% of standard rate** |
+| **Core maintenance temp** | *Same as Normal* | Standard | **Allowed below 130 °C; time skip allowed while cooling** |
+| **Chemistry module** | *Same as Normal* | Optional | **Always ON** |
+| **Torque stabilizer** | *Same as Normal* | Aggressive (±4% dead zone) | **Smoothed** (no fixed output hold) |
+| **Demand curve** | **−25%** (with *Demand follows level*) | Full curve | *Same as Normal* |
+| **City excess tolerance (+10%)** | **No limit** (city won't disconnect you for delivering excess power) | Applied (60-min buffer >110% → disconnect) | *Same as Normal* |
+| **Out-of-sync grid breaker** | **No damage** | Equipment damage | *Same as Normal* |
+| **Unauthorized supply cut** | **No license loss** | License loss after 12 h | *Same as Normal* |
+| **NAEC Audits** | **None** | Every 5 days (from Day 10) + post-emergency | *Same as Normal* |
+| **Prestige points** | **Daily per MWh + objectives** | Objectives + 65,500 audit bonus (≥90% demand met) | *Same as Normal* |
+| **Repair costs** | **−25%** | Normal | *Same as Normal* |
+| **Shutdown refusal** | **Never** | 1 in 5 refused (blocks rest of day) | *Same as Normal* |
+| **Frozen time cost** | **5 pts / real sec** (free in Tutorial) | 50 pts / real sec | *Same as Normal* |
+| **Crane with critical alarms** | **Enabled** | Locked | *Same as Normal* |
+| **Analog meters without power** | **Work** | Do not work | *Same as Normal* |
 
 ### Essential Operator Interface & Navigation
-- **Plant Map (`M`):** Multi-floor architectural blueprint showing room names, stairs/elevators, and your live position & facing arrow.
-- **Shortcut Guide (`H`) & Cursor Mode (`ALT`):** Press `H` for keybindings; press `ALT` to toggle free cursor mode for clicking panel controls cleanly without swinging the camera. Right-click components to inspect exact live numeric values.
-- **Operator Tablet (`TAB`):** Access **AO (Operational Assistant)**, Maintenance Reports, Plant Situation Analysis, Startup **Checklist** (inside Status app), Marketplace, Bank, Crane remote/auto controls, and City Communications.
-- **Panel Activation Levers:** Grey/green-lit breaker levers tucked along the front desk edge energize each panel and its sensors. If a section's gauges are dark, flip its desk lever first—then verify power in the remote room housing that sensor.
-- **Live Plant Diagram Monitor & CCTV:** A dedicated monitor displays 6 live mimic diagrams (*Primary circuit, Pressurizer, Secondary circuit, Cooling, Chemical system, Steam jet ejector*), while the desk CCTV console displays up to 4 split-screen security feeds across the plant.
-- **Accessibility:** Settings include a **Color-Blind Mode** (adding distinct shapes to status lights/gauges) and gauge backlight brightness control.
+- **Plant Map (`M`):** Map (note that it has multiple areas/pages and the live map shows only the area where you're currently at.)
+- **Shortcut Guide (`H`):** Read it at least once, it's the only place where you will learn about tools like the Geiger counter or flashlight.
+- **Cursor Mode (`ALT`):** Press `ALT` to toggle free cursor mode. Hold right-click on components to inspect them and show exact live numeric values on analog gauges.
+- **Operator Tablet (`TAB`):** AO control, city communication, shop, etc.
+- **Panel Activation Levers:** Grey/green-lit breaker levers tucked along the front desk edge of all control panels energize each panel and its sensors. If a section's gauges are dark, flip its desk lever up.
+- **Live Plant Diagram Monitor & CCTV:** A CCTV console displays up to 4 split-screen security feeds across the plant. To switch specific camera in split-screen mode, type the screen number (1-4) first and then the camera number (e.g. 25 - show transformers (5) on screen 2)
 
 ---
 
 ## 2. Plant Architecture, Three-Loop Isolation & Main Valve Map
 
 ### The Physics: Defense-in-Depth Through Three Isolated Loops
-Why doesn't a PWR simply boil water inside the reactor vessel and pipe that steam straight to the turbine? *(Note: a **Boiling Water Reactor [BWR]** actually does that—meaning its entire turbine hall is mildly radioactive!)* A **PWR** instead uses **three physically separate water loops** connected only by metal heat-exchanger walls:
+Why doesn't a PWR simply boil water inside the reactor vessel and pipe that steam straight to the turbine? *Note: A Boiling Water Reactor [BWR] actually does that—meaning its turbine hall must be heavily shielded while running and its turbines/condensers require radiological controls (passing through "friskers" on the way out) and protective anti-contamination gear ("anti-Cs") during maintenance! Cleaner turbine maintenance (alongside the U.S. Navy's early adoption of PWRs for submarines) is a big reason the PWR became the world's most popular reactor design.* 
+A **PWR** instead uses **three physically separate water loops** connected only by metal heat-exchanger walls:
 
 1. **Primary Loop (Loop 1 — Orange: `L1A`, `L1B`, `L1C`):** Closed, high-pressure (**~160 bar**) liquid-water circuit completely inside the Containment Building. Primary Circulation Pumps (`A1/B1/C1`) push hot water (~320–350 °C) from the Reactor Core through thousands of metal tubes inside the Steam Generators and return cooled water to the core. **Radioactivity stays trapped inside Loop 1.**
 2. **Secondary Loop (Loop 2 — Green: `L2A`, `L2B`, `L2C`):** Closed, lower-pressure (**~60 bar** at the Steam Generators, dropping to **~0.1 bar vacuum** in the Condenser) two-phase steam/water cycle. Clean water boils on the *outside* of the Steam Generator tubes, expands through **Turbines A/B/C** (or skips them through **Red Bypass** pipes), condenses back into liquid water in the Condenser, and is pumped back to the Steam Generators by **Secondary Circulation Pumps (`A2/B2/C2`)**.
@@ -129,7 +130,7 @@ Inside the thick steel **Reactor Pressure Vessel (RPV)** sit uranium dioxide ($\
    - **Subcritical ($k_\text{eff} < 1$, `COOL`):** Each generation produces fewer neutrons than the last → reactor power falls toward zero.
    - **Critical ($k_\text{eff} = 1$, `CONSTANT`):** Exactly one neutron from every fission triggers one new fission → **power stays perfectly steady** (whether at 1 MW or 1,000 MW!). Notice a crucial truth: **control rod position sets the *rate of change* of power (reactivity), not a fixed power level!** To raise power, you pull rods slightly (`HEAT` / supercritical), wait until power/temperature reaches your target, and then push rods **back to the critical balance point (`CONSTANT`)** to hold steady.
    - **Supercritical ($k_\text{eff} > 1$, `HEAT`):** Neutron population grows exponentially → temperature and power climb rapidly.
-3. **Delayed Neutrons — Why Humans Can Control a Reactor:** Over 99.3% of fission neutrons appear instantaneously (**prompt neutrons**, in ~$10^{-14}$ s). If those were the only neutrons, a slightly supercritical reactor would double in milliseconds—impossible for any mechanical rod to catch. Fortunately, **~0.65% of neutrons are *delayed neutrons*** emitted seconds to minutes later by decaying fission fragments! Keeping the reactor slightly below prompt criticality stretches the average neutron lifetime from microseconds to seconds, giving operators and rod motors plenty of time to react smoothly.
+3. **Delayed Neutrons — Why Humans Can Control a Reactor:** Over 99.3% of fission neutrons appear instantaneously (**prompt neutrons**, in $\sim 10^{-14}$ s). If those were the only neutrons, a slightly supercritical reactor would double in milliseconds—impossible for any mechanical rod to catch. Fortunately, **~0.65% of neutrons are *delayed neutrons*** emitted seconds to minutes later by decaying fission fragments! Keeping the reactor slightly below prompt criticality stretches the average neutron lifetime from microseconds to seconds, giving operators and rod motors plenty of time to react smoothly.
 4. **Negative Temperature Coefficient (NTC) — Nature's Built-In Thermostat:** In a PWR, as primary water gets hotter, it expands and becomes **less dense**. Fewer water molecules between fuel pins mean less neutron moderation, which **automatically lowers reactivity** and brakes the chain reaction! *(Conversely, injecting cold water or suddenly overcooling the primary loop makes the water denser, increases moderation, and causes a **positive reactivity spike**!)*
 5. **Control Rods (Neutron Poisons):** Rods made of neutron-hungry materials (silver-indium-cadmium, boron carbide, or hafnium) soak up thermal neutrons before they reach uranium. Inserting rods (`100%`) kills reactivity; withdrawing them (`000%`) frees neutrons for fission.
 
@@ -296,7 +297,7 @@ The difference $T_\text{sat}(P) - T_\text{water}$ is your **Subcooling Margin**.
 ## 6. Primary Coolant System, Charging/Makeup & Water Supply
 
 ### The Physics: Forced Convection, Inventory Control & Biological Shielding
-Splitting uranium releases enormous heat inside a compact volume. The **Primary Coolant System** removes that heat continuously via **forced convection**: high-capacity **Reactor Coolant Pumps (RCPs)** drive pressurized liquid water upward through the hot fuel assemblies (absorbing thermal energy and rising by $\Delta T \approx 25\text{–}35\text{ °C}$), out the **hot leg** into the Steam Generators, and back through the **cold leg** into the bottom of the reactor vessel.
+Splitting uranium releases enormous heat inside a compact volume. The **Primary Coolant System** removes that heat continuously via **forced convection**: high-capacity **Reactor Coolant Pumps (RCPs)** drive pressurized liquid water upward through the hot fuel assemblies (absorbing thermal energy and rising by $\Delta T \approx 25\text{--}35\,^\circ\text{C}$), out the **hot leg** into the Steam Generators, and back through the **cold leg** into the bottom of the reactor vessel.
 
 Alongside main circulation, every PWR requires a **Charging & Volume Control System** to:
 - **Fill and maintain primary water inventory** (compensating for leaks, venting, or thermal contraction during cooldown).
@@ -392,9 +393,9 @@ Keeping a Steam Generator happy comes down to **two simultaneous conservation la
     - Base steam pipe capacity is **`50 kg/min` at 100% MSCV** (**nominal flow around ~66% open**). Installing both levels of the **EVAPORATOR** upgrade (+10% each) raises capacity up to **~60 kg/min**.
     - Remember: `MSCV` throttles steam into the **Turbine**, while **`TURBINE BYPASS`** (on the Generation panel) routes steam around the turbine straight to the Condenser.
   - **`SECONDARY PUMP SPEED`:** Controls Secondary Circulation Pumps (`A2/B2/C2`, linear flow vs. % speed; consume oil while running) returning **liquid condensate from the Condenser back into each Steam Generator**.
-  - **`PRESSURE RELIEF VENTS` (`01/02/03`):** Manual emergency steam release switches directly to atmosphere.
+  - **`PRESSURE RELIEF VENTS` (`01/02/03`):** Manual emergency relief switches that vent **steam only** (they are located at the top of the steam generator) directly to atmosphere (fast relief for steam overpressure when `MSCV`/`BYPASS` aren't enough, at the cost of losing secondary water inventory).
 - **Drain System & Vents Panel (`DV01–DV03` & `CONDENSER DRAIN`):**
-  - `STEAM GENERATOR 1/2/3 DRAIN VALVE` (`DV01/DV02/DV03`): Drains **liquid water** out of a flooded or liquid-locked SG into the front-of-building *Steam Generator Evaporator Pool*.
+  - `STEAM GENERATOR 1/2/3 DRAIN VALVE` (`DV01/DV02/DV03`): **Bottom** drain valves that dump **liquid water** (not steam—see `PRESSURE RELIEF VENTS` above) out of a flooded or liquid-locked SG—or during fast shutdown cooldowns—into the front-of-building *Steam Generator Evaporator Pool* (looks like a large brick well).
   - `CONDENSER DRAIN VALVE`: Drains excess liquid water from an overfilled Condenser.
   - **`VENT CORE VALVE 01` (Red):** Emergency **primary steam/vapor vent** (shown as `Vent %` atop the Core on the Primary Circuit mimic, lighting `VENT VALVE` on the Reactor Core desk when open). Vents steam and steam overpressure out of the core during primary-boiling or meltdown emergencies (when **`STEAM LEVEL`** on the Reactor Core desk and **`STEAM DETECTED` / `HIGH STEAM LEVEL`** on the overhead annunciator board light up). It does **not** drain liquid water from the Core Vessel—use **`RCV`** on the **Loop Overview panel** for draining coolant. During normal subcooled operation, opening it has no effect.
   - **`TURBINE A/B/C VENT`:** Emergency turbine steam vents (capable of stopping a turbine when opened fully). *(Keep all drains & vents at `000%` and switches returned to `OFF` during normal ops!)*
@@ -404,7 +405,7 @@ Keeping a Steam Generator happy comes down to **two simultaneous conservation la
   - `RETURN FLOW` < `EVAPORATION RATE` → SG water level falling → raise `SECONDARY PUMP SPEED` (or drop SG pressure if pressure is blocking return flow).
   - `EVAPORATION RATE` > `STEAM OUTLET` → SG pressure climbing → open `MSCV` / `BYPASS` slightly or lower core power/primary flow.
   - `STEAM OUTLET` > `EVAPORATION RATE` → SG pressure falling → close `MSCV` slightly or raise core power/primary flow.
-- **The Liquid-Locked Overpressure Trap:** If SG pressure climbs so high that water's boiling point ($T_\text{sat}$) exceeds the SG water temperature, **boiling stops completely** (just like inside the primary loop!). Because `MSCV` and `TURBINE BYPASS` pass **steam only**—not liquid water—opening them won't relieve a liquid-locked SG! Rescue it by briefly opening **`DV01/DV02/DV03` (Steam Generator Drain Valve)** on the Drain System panel while reducing primary heat.
+- **The Liquid-Locked Overpressure Trap:** If SG pressure climbs so high that water's boiling point ($T_\text{sat}$) exceeds the SG water temperature, **boiling stops completely** (just like inside the primary loop!). Because `MSCV`, `TURBINE BYPASS`, and `PRESSURE RELIEF VENTS` all sit at the **top** and pass **steam only**—not liquid water—opening them won't relieve a liquid-locked SG! Rescue it by briefly opening the **bottom** **`DV01/DV02/DV03` (Steam Generator Drain Valve)** on the Drain System panel while reducing primary heat.
 - **Ambient Weather Heat Loss:** When weather effects are enabled, Steam Generators continuously lose a small amount of heat to outdoor air—expect slightly more condensation inside the SG during frigid winter weather!
 
 > ### Real-World Comparison: Giant Vertical U-Tube Steam Generators
@@ -550,7 +551,9 @@ If you hold your control rods completely still for 12 hours, why does reactor po
 #### 1. The Iodine-135 → Xenon-135 Decay Chain ("The Iodine Pit")
 When $^{235}\text{U}$ splits, one of its most common fission chains produces radioactive **Iodine-135** (which absorbs almost no neutrons). Over hours, $^{135}\text{I}$ beta-decays into **Xenon-135**, which in turn decays into harmless **Cesium-135**:
 
-$$^{235}\text{U} + n \longrightarrow \dots \longrightarrow {}^{135}\text{I} \;\xrightarrow{\;t_{1/2} = 6.57\text{ h}\;}\; {}^{135}\text{Xe} \;\xrightarrow{\;t_{1/2} = 9.14\text{ h}\;}\; {}^{135}\text{Cs}$$
+$$
+{}^{235}\text{U} + n \longrightarrow \dots \longrightarrow {}^{135}\text{I} \;\xrightarrow{\;t_{1/2} = 6.57\text{ h}\;}\; {}^{135}\text{Xe} \;\xrightarrow{\;t_{1/2} = 9.14\text{ h}\;}\; {}^{135}\text{Cs}
+$$
 
 **Why $^{135}\text{Xe}$ is a monster:** Xenon-135 has the largest thermal neutron absorption cross-section of any known isotope—roughly **2.6 million barns** (hundreds of times greedier than boron or cadmium!). Every $^{135}\text{Xe}$ atom acts like a microscopic black hole soaking up neutrons and choking the chain reaction.
 
@@ -849,4 +852,4 @@ The *Nucleares* reactor vessel is split into **two accessible internal floors**:
 > ### Real-World Comparison: Could You Ever Walk Inside a Real Reactor Vessel?
 > - **No Side Doors at 155 Bar:** A real PWR Reactor Pressure Vessel is a seamless forged steel cylinder with walls **20+ cm (8+ inches) thick** engineered to contain 155–160 bar of superheated water and intense neutron bombardment for 60+ years. It has **no side floodgates or walk-in armored doors**—the only way in is unbolting the massive hemispherical top head during a refueling outage, while flooding the entire cavity above it with **7–10 meters of borated water** for radiation shielding.
 > - **Why Pulling Control Rods to `0%` Does Nothing in a Dry Core:** In both *Nucleares* and real Pressurized Water Reactors, **water is the neutron moderator**. Without water to slow fast fission neutrons down to thermal speeds, $^{235}\text{U}$ cannot sustain a chain reaction—even with every control rod completely withdrawn!
-> - **Fresh vs. Irradiated Fuel (Why Standing Next to Fresh Fuel Doesn't Kill You):** Surprisingly, standing inches from a **brand-new, un-irradiated** uranium fuel assembly is safe in real life too! Fresh enriched $\text{UO}_2$ ($3\text{–}5\%$ $^{235}\text{U}$) emits weak alpha particles completely stopped by its zirconium cladding (technicians inspect fresh assemblies up close wearing clean cotton gloves). Fuel only becomes lethally radioactive **after undergoing nuclear fission**, when it fills with intense gamma-emitting fission products ($^{137}\text{Cs}$, $^{131}\text{I}$, $^{90}\text{Sr}$). *(Similarly, in *Nucleares*, intact fresh fuel at 100% integrity won't irradiate the core room—radiation zones trigger once fuel is mechanically ruptured by dropping it, overheated/damaged below 100% integrity, or thermally stressed while hot. And the dramatic cyan glow in dry air is pure artistic license: real Cherenkov radiation only glows underwater!)*
+> - **Fresh vs. Irradiated Fuel (Why Standing Next to Fresh Fuel Doesn't Kill You):** Surprisingly, standing inches from a **brand-new, un-irradiated** uranium fuel assembly is safe in real life too! Fresh enriched $\text{UO}_2$ (3–5% $^{235}\text{U}$) emits weak alpha particles completely stopped by its zirconium cladding (technicians inspect fresh assemblies up close wearing clean cotton gloves). Fuel only becomes lethally radioactive **after undergoing nuclear fission**, when it fills with intense gamma-emitting fission products ($^{137}\text{Cs}$, $^{131}\text{I}$, $^{90}\text{Sr}$). *(Similarly, in *Nucleares*, intact fresh fuel at 100% integrity won't irradiate the core room—radiation zones trigger once fuel is mechanically ruptured by dropping it, overheated/damaged below 100% integrity, or thermally stressed while hot. And the dramatic cyan glow in dry air is pure artistic license: real Cherenkov radiation only glows underwater!)*
