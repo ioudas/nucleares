@@ -4,6 +4,10 @@
 >
 > **Why this manual exists:** A nuclear power plant is ultimately an extraordinarily elegant steam engine—splitting heavy atoms to boil water, spinning copper magnets in a magnetic field, and turning the exhaust back into water so the cycle repeats safely for years. Every chapter below starts with **the real nuclear, thermal, or electrical physics** behind a system, then maps those principles directly onto the **exact *Nucleares* control panels, piping diagrams, and gameplay traps**, and finishes with an expanded **Real-World Comparison** showing where *Nucleares* mirrors actual Pressurized Water Reactors (PWRs) and where it takes creative liberties for gameplay.
 
+
+**BONUS:** A letter from your future self:
+Making tiny inputs and patiently waiting for things to settle (using time compression as needed) is the way to avoid riding the train with a nuclear mushroom in the background.
+
 ---
 
 ## Table of Contents
